@@ -17,3 +17,8 @@ Real-time software synthesizer based on the SoundFont 2 specifications. It does 
 Advanced drum machine. It's main goal is to bring professional yet simple and intuitive pattern-based drum programming. It uses its own drumkit format and have an integrated editor to modify and create new drum kits.
 
 [Link to Hydrogen Wiki](https://github.com/hydrogen-music/hydrogen/wiki)
+
+## Audacity - Audio recording and editing
+Multi-track audio editor and recorder. It can be used to record real instruments and create sound samples.
+
+[Link to Audacity web page](http://www.audacityteam.org/)
