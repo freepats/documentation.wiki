@@ -1,0 +1,19 @@
+## Swami - SoundFont editor
+Software for editing, managing and playing musical instruments for MIDI music composition. The editor is currently focused on the sf2 format. Uses FluidSynth as its playing engine.
+
+[Link to Swami web page](http://www.swamiproject.org/)
+
+## Polyphone - SoundFont editor
+Software for creating and editing a musical instrument based on samples, using the sf2 format. It has been designed to efficiently deal with big sets of instruments involving a large amount of data.
+
+[Link to Polyphone web page](http://www.polyphone.fr/)
+
+## FluidSynth - Software synthesizer
+Real-time software synthesizer based on the SoundFont 2 specifications. It does not have a graphical user interface (though there are independend applications that provide one). Several applications utilize it and it has even found its way onto embedded systems and some mobile apps.
+
+[Link to FluidSynth web page](http://www.fluidsynth.org/)
+
+## Hydrogen - Drum machine
+Advanced drum machine. It's main goal is to bring professional yet simple and intuitive pattern-based drum programming. It uses its own drumkit format and have an integrated editor to modify and create new drum kits.
+
+[Link to Hydrogen Wiki](https://github.com/hydrogen-music/hydrogen/wiki)
