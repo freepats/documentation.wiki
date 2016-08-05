@@ -4,8 +4,8 @@ FreePats is a project to create a free and open collection of digital instrument
 
 General information about FreePats
 * History and News
-* [[How to contribute|Contribute]]
+* [[How to contribute]]
 
 Documentation
 * Sound bank formats
-* [[Free software programs|Software]]
+* [[Free software programs]]
