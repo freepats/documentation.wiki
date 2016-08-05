@@ -5,6 +5,7 @@ FreePats is a project to create a free and open collection of digital instrument
 ## General information about FreePats
 * History and News
 * [[How to contribute]]
+* List of missing instruments
 
 ## Documentation
 * Sound bank formats
