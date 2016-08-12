@@ -25,6 +25,4 @@ If a high quality version of the same sound bank already exists, it should be ea
 * Remove velocity and randomization layers. They add a lot of size, and depending on the required application they may not be required.
 * Reduce the number of samples per octave.
 
-Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space.
-
-The correct number of samples to avoid noticeable artifacts will vary depending on the instrument, if you can notice a transition between different samples then you'll probably need more in the middle.
+Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space. The correct number of samples per octave to avoid noticeable artifacts will vary depending on the instrument, if you can notice a transition between different samples then you'll probably need to put another one in the middle.
