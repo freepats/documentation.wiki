@@ -26,3 +26,7 @@ If a high quality version of the same sound bank already exists, it should be ea
 * Reduce the number of samples per octave.
 
 Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space. The correct number of samples per octave to avoid noticeable artifacts will vary depending on the instrument, if you can notice a transition between different samples then you'll probably need to put another one in the middle. [To do: we need to write a tutorial for this]
+
+## Documentation
+
+We are moving the old documentation to this pages, and hopefully expanding it. Please contribute tutorials and examples about installing and using sound banks within free software programs, creating and editing new sound banks, audio processing, synthesizers...
