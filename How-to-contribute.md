@@ -16,6 +16,8 @@ You can create a sound bank, either using sound samples recorded by yourself or 
 
 There are several [[free software programs|Free software programs]] that can be used for this task.
 
+[To do: we need tutorials for editing raw samples and creating different formats of sound banks]
+
 ## Create a small version of a sound bank
 
 A smaller, lower quality version of a sound bank is sometimes useful, when full quality is not required and to use less resources. That's specially important within mobile applications.
@@ -29,4 +31,4 @@ Sometimes velocity layers may be simulated by creating filtered layers, which ta
 
 ## Documentation
 
-We are moving the old documentation to this pages, and hopefully expanding it. Please contribute tutorials and examples about installing and using sound banks within free software programs, creating and editing new sound banks, audio processing, synthesizers...
+We are moving the old documentation to this pages, and hopefully expanding it. Please contribute tutorials and examples about installing and using sound banks within free software programs, creating and editing new sound banks, audio processing, synthesizers, technical details about sound bank formats...
