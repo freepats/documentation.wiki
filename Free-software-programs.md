@@ -18,6 +18,11 @@ Advanced drum machine. It's main goal is to bring professional yet simple and in
 
 [Link to Hydrogen Wiki](https://github.com/hydrogen-music/hydrogen/wiki)
 
+## DrumGizmo - High quality drum composer
+Multichannel multilayered drum plugin and stand-alone application. It enables you to compose drums in midi and mix them with a multichannel approach. It is comparable to that of mixing a real drumkit that has been recorded with a multimic setup.
+
+[Link to DrumGizmo web page](http://www.drumgizmo.org/)
+
 ## Audacity - Audio recording and editing
 Multi-track audio editor and recorder. It can be used to record real instruments and create sound samples.
 
