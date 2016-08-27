@@ -24,7 +24,7 @@ A smaller, lower quality version of a sound bank is sometimes useful, when full 
 
 If a high quality version of the same sound bank already exists, it should be easier to create a small version:
 
-* Remove velocity and randomization layers. They add a lot of size, and depending on the required application they may not be required.
+* Remove velocity and randomization layers. They add a lot of size, and depending on the intended usage they may not be required.
 * Reduce the number of samples per octave.
 
 Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space. The correct number of samples per octave to avoid noticeable artifacts will vary depending on the instrument, if you can notice a transition between different samples then you'll probably need to put another one in the middle. [To do: we need to write a tutorial for this]
