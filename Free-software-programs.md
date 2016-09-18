@@ -27,3 +27,28 @@ Multichannel multilayered drum plugin and stand-alone application. It enables yo
 Multi-track audio editor and recorder. It can be used to record real instruments and create sound samples.
 
 [Link to Audacity web page](http://www.audacityteam.org/)
+
+## MilkyTracker 
+Create and listen to mod and xm files.
+
+[Link to MilkyTracker web page](http://milkytracker.org/)
+
+## TiMidity++
+Midi player.  Can convert midi to wave files.
+
+[Link to TiMidity++ web page](http://timidity.sourceforge.net/)
+
+## abcmidi
+Convert ABC notation (which can be created in any text editor) to midi and back again.
+
+[Link to abcmidi web page](http://abc.sourceforge.net/abcMIDI/)
+
+## abcm2ps
+Convert ABC notation to Postscript sheet music for printing.  One can even add guitar tablature using special fonts.
+
+[Link to abcm2ps web page](http://moinejf.free.fr/)
+
+## sox - SOund Exchange
+Swiss army knife of sound processing programs.  Audio conversion utilities.
+
+[Link to sox web page](http://sox.sourceforge.net/)
