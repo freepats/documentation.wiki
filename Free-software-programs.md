@@ -52,3 +52,8 @@ Convert ABC notation to Postscript sheet music for printing.  One can even add g
 Swiss army knife of sound processing programs.  Audio conversion utilities.
 
 [Link to sox web page](http://sox.sourceforge.net/)
+
+## gramofile
+Records/plays audio and has audio filtering to remove noise.
+
+[Link to gramofile web site](http://www.opensourcepartners.nl/~costar/gramofile/)
