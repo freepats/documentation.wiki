@@ -48,7 +48,7 @@ Convert ABC notation to Postscript sheet music for printing.  One can even add g
 
 [Link to abcm2ps web page](http://moinejf.free.fr/)
 
-## sox - SOund Exchange
+## sox - SOund eXchange
 Swiss army knife of sound processing programs.  Audio conversion utilities.
 
 [Link to sox web page](http://sox.sourceforge.net/)
