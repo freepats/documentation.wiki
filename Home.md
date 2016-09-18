@@ -11,3 +11,4 @@ FreePats is a project to create a free and open collection of digital instrument
 * Sound bank formats
 * [[Free software programs]]
 * [[Music related tutorials]]
+* [[Soundfont resources]]
