@@ -1,0 +1,14 @@
+## Freesound
+Collaborative database of Creative Commons licensed sounds
+
+[Link to web site](https://www.freesound.org/)
+
+## Philharmonia Orchestra Sound Samples
+Creative Commons licensed sound samples
+
+[Link to samples](http://www.philharmonia.co.uk/explore/make_music/)
+
+## MuseScore Soundfont links
+SoundFonts recommended by the MuseScore project
+
+[Link to web site](https://musescore.org/en/handbook/soundfont)
