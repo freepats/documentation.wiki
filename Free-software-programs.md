@@ -57,3 +57,8 @@ Swiss army knife of sound processing programs.  Audio conversion utilities.
 Records/plays audio and has audio filtering to remove noise.
 
 [Link to gramofile web site](http://www.opensourcepartners.nl/~costar/gramofile/)
+
+## FLTK Midi Keyboard
+On screen Midi Keyboard using FLTK GUI library and rtmidi MIDI library.
+
+[Link to FL_MIDIKeyboard source at github](https://github.com/ncassetta/Fl_MIDIKeyboard)
