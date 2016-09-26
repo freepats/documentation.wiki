@@ -62,3 +62,10 @@ Records/plays audio and has audio filtering to remove noise.
 On screen Midi Keyboard using FLTK GUI library and rtmidi MIDI library.
 
 [Link to FL_MIDIKeyboard source at github](https://github.com/ncassetta/Fl_MIDIKeyboard)
+
+## SDL Widgets examples
+Various audio programs including BigBand for music composition, SDL Widgets examples to make and edit waveforms and a synthesizer for Android devices.
+
+[Link to SDL Widgets based programs](http://members.chello.nl/w.boeke/)
+
+http://members.chello.nl/w.boeke/
