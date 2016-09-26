@@ -68,4 +68,7 @@ Various audio programs including BigBand for music composition, SDL Widgets exam
 
 [Link to SDL Widgets based programs](http://members.chello.nl/w.boeke/)
 
-http://members.chello.nl/w.boeke/
+## GUS patch tools
+Gus patch utilities based on timidity-tools.
+
+[Link to source](http://www.squeep.com/~steve/guspatch-tools-0.1.tar.bz2)
