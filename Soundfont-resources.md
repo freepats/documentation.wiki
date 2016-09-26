@@ -17,3 +17,8 @@ SoundFonts recommended by the MuseScore project
 A collection of public domain soundfonts and instrument/sound effect recordings.
 
 [Link to github archive](https://github.com/PlopGrizzly/PlopGrizzlySound)
+
+## University of Iowa Music Instrument Samples
+Freely available for use without restriction.
+
+[Link to web site](http://theremin.music.uiowa.edu/MIS.html)
