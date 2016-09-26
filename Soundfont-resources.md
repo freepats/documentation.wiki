@@ -12,3 +12,8 @@ Creative Commons licensed sound samples
 SoundFonts recommended by the MuseScore project
 
 [Link to web site](https://musescore.org/en/handbook/soundfont)
+
+## PlopGrizzly
+A collection of public domain soundfonts and instrument/sound effect recordings.
+
+[Link to github archive](https://github.com/PlopGrizzly/PlopGrizzlySound)
