@@ -78,7 +78,7 @@ Midi utilities with GUS support
 
 [Link to source](http://pkgs.fedoraproject.org/repo/pkgs/gt/gt-0.4-clean.tar.gz/d595e464e6403f4bd8c3cfc7c42b2aec/)
 
-## PaulStrech
+## PaulStretch
 Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
 
 [Link to program](http://hypermammut.sourceforge.net/paulstretch/)
