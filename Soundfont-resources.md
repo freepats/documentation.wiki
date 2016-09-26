@@ -32,3 +32,8 @@ Royalty free soundfonts created by Ethan Winer.
 Links to free sound sample resources.
 
 [Link to wiki](http://wiki.laptop.org/go/Free_sound_samples)
+
+## Titanic Soundfont
+Public domain, high quality MIDI soundfont by Luke Sena.
+
+[Link to Arch Linux archive](https://aur.archlinux.org/packages/soundfont-titanic/)
