@@ -4,7 +4,7 @@ Feel free to contribute or get involved via the [mailing list](http://lists.zenv
 
 ## Record a new instrument
 
-If you have access to a real musical instrument, it can be recorded to create a sound bank. See the list of instruments and find which ones are missing.
+If you have access to a real musical instrument, it can be recorded to create a sound bank. See the [[list of instruments|List of missing instruments]] and find which ones are missing.
 
 * Record sound samples at 44kHz 16bit or more.
 * Use good quality microphones and an acoustically adequate room if possible.
