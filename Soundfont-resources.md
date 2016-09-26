@@ -22,3 +22,13 @@ A collection of public domain soundfonts and instrument/sound effect recordings.
 Freely available for use without restriction.
 
 [Link to web site](http://theremin.music.uiowa.edu/MIS.html)
+
+## Ethan's Original Soundfonts
+Royalty free soundfonts created by Ethan Winer.
+
+[Link to web site](http://ethanwiner.com/ewsf2.html)
+
+## OLPC Free sound samples
+Links to free sound sample resources.
+
+[Link to wiki](http://wiki.laptop.org/go/Free_sound_samples)
