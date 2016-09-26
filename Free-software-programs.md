@@ -72,3 +72,13 @@ Various audio programs including BigBand for music composition, SDL Widgets exam
 Gus patch utilities based on timidity-tools.
 
 [Link to source](http://www.squeep.com/~steve/guspatch-tools-0.1.tar.bz2)
+
+## GT
+Midi utilities with GUS support
+
+[Link to source](http://pkgs.fedoraproject.org/repo/pkgs/gt/gt-0.4-clean.tar.gz/d595e464e6403f4bd8c3cfc7c42b2aec/)
+
+## PaulStrech
+Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
+
+[Link to program](http://hypermammut.sourceforge.net/paulstretch/)
