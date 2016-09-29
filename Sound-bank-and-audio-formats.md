@@ -2,3 +2,8 @@
 File format information backed up at archive.org from the no longer available wotsits.org site
 
 [Link to archives](https://web.archive.org/web/20150323133016/http://www.wotsit.org/list.asp?fc=12)
+
+## SFZ File Format
+SFZ is a format for creating musical instruments for sample-based synthesizers, based on text file description.
+
+[Link to documentation for version 1 of SFZ](http://www.sfzformat.com/legacy/)
