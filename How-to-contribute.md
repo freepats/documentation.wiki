@@ -1,4 +1,4 @@
-In the same spirit as [free software](http://www.fsf.org/about/what-is-free-software), sound samples in the FreePats project are distributed under free licenses. Any uploaded content must be original, its origin and authors must be known and it must be published under a [suitable license](http://freepats.zenvoid.org/beta/licenses.html).
+In the same spirit as [free software](http://www.fsf.org/about/what-is-free-software), sound samples in the FreePats project are distributed under free licenses. Any uploaded content must be original, its origin and authors must be known and it must be published under a [suitable license](http://freepats.zenvoid.org/licenses.html).
 
 Feel free to contribute or get involved via the [mailing list](http://lists.zenvoid.org/listinfo.cgi/freepats-zenvoid.org). If you want to start a new task, please send an announcement in the mailing list to avoid duplication of efforts.
 
@@ -27,7 +27,7 @@ If a high quality version of the same sound bank already exists, it should be ea
 * Remove velocity and randomization layers. They add a lot of size, and depending on the intended usage they may not be required.
 * Reduce the number of samples per octave.
 
-Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space. The correct number of samples per octave to avoid noticeable artifacts will vary depending on the instrument, if you can notice a transition between different samples then you'll probably need to put another one in the middle. [To do: we need to write a tutorial for this]
+Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space. The correct number of samples per octave to avoid noticeable artifacts will vary depending on the instrument, if you can notice a transition between different samples then you'll probably need to put another one in the middle.
 
 ## Documentation
 
