@@ -4,6 +4,7 @@ Creative Commons licensed music theory PDF.
 [Link to ebook](http://tobyrush.com/theorypages/index.html)
 
 ## Programming and Using Linux Sound - in depth
+Nice introduction to music software on Linux.
 Has some good coding examples using midi code such as TiMidity++ and other midi libraries.
 
 [Link to online book](https://jan.newmarch.name/LinuxSound/)
