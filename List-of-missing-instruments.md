@@ -42,7 +42,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     25 | Nylon-String Guitar        | **Done**       |          |
 |     26 | Steel-String Guitar        | **Done**       |          |
 |     27 | Jazz Electric Guitar       |                |          |
-|     28 | Clean Electric Guitar      | In development |          |
+|     28 | Clean Electric Guitar      | **Done**       |          |
 |     29 | Muted Electric Guitar      | In development |          |
 |     30 | Overdriven Guitar          |                |          |
 |     31 | Distortion Guitar          | In development |          |
