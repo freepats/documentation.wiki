@@ -44,13 +44,13 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     27 | Jazz Electric Guitar       |                |          |
 |     28 | Clean Electric Guitar      | **Done**       |          |
 |     29 | Muted Electric Guitar      | In development |          |
-|     30 | Overdriven Guitar          |                |          |
+|     30 | Overdriven Guitar          | In development |          |
 |     31 | Distortion Guitar          | In development |          |
 |     32 | Guitar harmonics           |                |          |
 
 | Number | Instrument name            | Status         | Comments |
 | ------:| -------------------------- | -------------- | -------- |
-|     33 | Acoustic Bass              |                |          |
+|     33 | Acoustic Bass              | In development |          |
 |     34 | Electric Bass (finger)     | **Done**       |          |
 |     35 | Electric Bass (pick)       |                |          |
 |     36 | Fretless Bass              |                |          |
