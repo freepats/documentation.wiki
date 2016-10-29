@@ -45,7 +45,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     28 | Clean Electric Guitar      | **Done**       |          |
 |     29 | Muted Electric Guitar      | In development |          |
 |     30 | Overdriven Guitar          | In development |          |
-|     31 | Distortion Guitar          | In development |          |
+|     31 | Distortion Guitar          | **Done**       |          |
 |     32 | Guitar harmonics           |                |          |
 
 | Number | Instrument name            | Status         | Comments |
