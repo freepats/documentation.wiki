@@ -118,7 +118,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 | ------:| -------------------------- | -------------- | -------- |
 |     81 | Lead 1 (square)            | In development |          |
 |     82 | Lead 2 (sawtooth)          | In development |          |
-|     83 | Lead 3 (calliope)          | In development |          |
+|     83 | Lead 3 (calliope)          | *Done*         |          |
 |     84 | Lead 4 (chiff)             | In development |          |
 |     85 | Lead 5 (charang)           | In development |          |
 |     86 | Lead 6 (voice)             |                |          |
