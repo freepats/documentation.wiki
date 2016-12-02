@@ -43,7 +43,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     26 | Steel-String Guitar        | **Done**       |          |
 |     27 | Jazz Electric Guitar       |                |          |
 |     28 | Clean Electric Guitar      | **Done**       |          |
-|     29 | Muted Electric Guitar      | In development |          |
+|     29 | Muted Electric Guitar      | **Done**       |          |
 |     30 | Overdriven Guitar          | In development |          |
 |     31 | Distortion Guitar          | **Done**       |          |
 |     32 | Guitar harmonics           |                |          |
