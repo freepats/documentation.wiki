@@ -10,6 +10,8 @@ If you have access to a real musical instrument, it can be recorded to create a 
 * Use good quality microphones and an acoustically adequate room if possible.
 * Document all information that you have about the original instrument, microphones, recording equipment and conditions. Include photos if you want.
 
+Please visit this page for more information about sampling: [[How to record an instrument]]
+
 ## Create a new sound bank
 
 You can create a sound bank, either using sound samples recorded by yourself or taking sound samples from an instrument in the FreePats archive that has not been converted to a sound bank format yet.
