@@ -2,7 +2,7 @@ In order to make a sound bank, you will need to record notes from a real instrum
 
 ## How many samples are needed?
 
-The individual recordings of sounds are usually called "samples" of an instrument.
+The individual recordings are usually called "samples" of an instrument.
 
 You will need different notes of the instrument, from the lowest to the highest pitch than the instrument can produce. It is not necessary to record each individual semitone from all octaves of the chromatic scale, usually 3 notes per octave (C,E,G#) is good enough. Any missing semitones can be created by the sythesizer by varying speed (and thus pitch) of the closest note.
 
@@ -20,9 +20,9 @@ Some instruments (grand piano, guitars...) will sound more natural if they have 
 
 ## Velocity layers
 
-The synthesizer will usually simulate a strong or soft performance by changing the amplitude (volume) of the samples played. The intensity on which a note is played is called "velocity" in the General MIDI standard. Real instruments however may sound different when played strong or soft, it is not only a variation of their loudness. Typically percussive instruments will produce much richer harmonics when they are attacked strong.
+The synthesizer will usually simulate a strong or soft performance by changing the amplitude (volume) of the samples played. The intensity on which a note is played is called "velocity" in the General MIDI standard. Real instruments however may sound different when played strong or soft, it is not only a variation of their loudness. Typically percussive instruments will produce much richer harmonic content when they are attacked strong.
 
-If you want to build a high quality sound bank, the instrument can be recorded several times for different intensities (or velocities). The set of samples for a similar velocity are usually refered as a "velocity layer".
+If you want to build a high quality sound bank, the instrument can be recorded several times for different intensities (or velocities). The set of samples with similar velocity are usually refered as a "velocity layer".
 
 You may want to record two velocity layers (medium and strong), or maybe more, it all depends on you and how much time do you want to dedicate. Sampling an instrument with full detail can be a laborious project, but it can be a fun and rewarding too.
 
@@ -30,4 +30,4 @@ You may want to record two velocity layers (medium and strong), or maybe more, i
 
 Some instruments will have a natural decay of the sound, think for example a piano. These are usually the easier to create, just record the whole note duration until it is completely silent. Large sound banks can include full note decays, and smaller sound banks could use trimmed down samples.
 
-Other instruments don't have a natural decay, think for example an organ, wind or bowed string instruments. They usually require loops that can be created later with software. Creating good loops can be a difficult and long task, it depends on the characteristics of the sound. During the recording process you only needed worry about recording around 10 seconds of each sample, processing will be done at a later time.
+Other instruments don't have a natural decay, think for example an organ, wind or bowed string instruments. They usually require loops that can be created later with software. During the recording process you only needed worry about recording around 10 seconds of each sample, processing will be done at a later time.
