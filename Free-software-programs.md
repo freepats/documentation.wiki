@@ -34,7 +34,8 @@ Create and listen to mod and xm files.
 [Link to MilkyTracker web page](http://milkytracker.org/)
 
 ## TiMidity++
-Midi player.  Can convert midi to wave files.
+Midi player. Can convert midi to wave files. Can play midi files over network. 
+Play midi files in archives. Can use GUS patches and soundfonts for voice data. Can play mod files and extract midi from mod files. Can display sound spectrogram. Can run as a service.
 
 [Link to TiMidity++ web page](http://timidity.sourceforge.net/)
 
