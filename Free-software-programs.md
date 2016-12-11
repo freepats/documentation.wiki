@@ -54,6 +54,11 @@ Swiss army knife of sound processing programs.  Audio conversion utilities.
 
 [Link to sox web page](http://sox.sourceforge.net/)
 
+## ffmpg
+A complete, cross-platform solution to record, convert and stream audio and video. 
+
+[Link to ffmpg web site](https://ffmpeg.org/)
+
 ## gramofile
 Records/plays audio and has audio filtering to remove noise.
 
