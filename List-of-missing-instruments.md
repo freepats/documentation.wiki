@@ -57,7 +57,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     37 | Slap Bass 1                |                |          |
 |     38 | Slap Bass 2                |                |          |
 |     39 | Synth Bass 1               | **Done**       |          |
-|     40 | Synth Bass 2               | In development |          |
+|     40 | Synth Bass 2               | **Done**       |          |
 
 | Number | Instrument name            | Status         | Comments |
 | ------:| -------------------------- | -------------- | -------- |
