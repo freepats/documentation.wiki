@@ -127,7 +127,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 
 | Number | Instrument name            | Status         | Comments |
 | ------:| -------------------------- | -------------- | -------- |
-|     89 | Pad 1 (new age)            | In development |          |
+|     89 | Pad 1 (new age)            | **Done**       |          |
 |     90 | Pad 2 (warm)               | In development |          |
 |     91 | Pad 3 (polysynth)          |                |          |
 |     92 | Pad 4 (choir)              |                |          |
