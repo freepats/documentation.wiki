@@ -6,8 +6,8 @@ Creating alternatives for instruments already completed are welcome, but missing
 
 | Number | Instrument name            | Status         | Comments |
 | ------:| -------------------------- | -------------- | -------- |
-|      1 | Acoustic Grand Piano       |                |          |
-|      2 | Bright Acoustic Piano      |                |          |
+|      1 | Acoustic Grand Piano       | In development |          |
+|      2 | Bright Acoustic Piano      | In development |          |
 |      3 | Electric Grand Piano       |                |          |
 |      4 | Honky-tonk Piano           |                |          |
 |      5 | Electric Piano 1           | **Done**       |          |
