@@ -88,3 +88,8 @@ Midi utilities with GUS support
 Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
 
 [Link to program](http://hypermammut.sourceforge.net/paulstretch/)
+
+## libPD
+Pure Data embeddable audio synthesis library.
+
+[Link to library and documentation](http://libpd.cc/about/)
