@@ -177,7 +177,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    124 | Bird Tweet                 |                |          |
 |    125 | Telephone Ring             |                |          |
 |    126 | Helicopter                 |                |          |
-|    127 | Applause                   |                |          |
+|    127 | Applause                   | In development |          |
 |    128 | Gunshot                    |                |          |
 
 ## FreePats 2.0 General MIDI Sound Set (percussion)
