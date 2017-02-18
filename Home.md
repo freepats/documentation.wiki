@@ -3,7 +3,7 @@
 FreePats is a project to create a free and open collection of digital instruments for music production. We would    like to collect sound samples that can be used to build sound banks for free software synthesizers.
 
 ## General information about FreePats
-* History and News
+* [[History and News]]
 * [[How to contribute]]
 * [[List of missing instruments]]
 
