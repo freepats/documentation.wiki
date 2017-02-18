@@ -4,7 +4,7 @@ Collaborative database of Creative Commons licensed sounds
 [Link to web site](https://www.freesound.org/)
 
 ## Philharmonia Orchestra Sound Samples
-Creative Commons licensed sound samples
+Creative Commons licensed sound samples. Please note that their web site lists an [additional condition that makes the samples non-free](http://freepats.zenvoid.org/other-sample-libraries.html#PhilharmoniaOrchestra).
 
 [Link to samples](http://www.philharmonia.co.uk/explore/make_music/)
 
