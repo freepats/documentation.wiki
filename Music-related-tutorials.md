@@ -13,3 +13,8 @@ Has some good coding examples using midi code such as TiMidity++ and other midi 
 Tutorial on creating music using ABC notation and TiMidity++
 
 [Link to article](http://distasis.com/recipes/music.htm)
+
+## The Theory and Technique of Electronic Music
+Book by [Miller Puckette](https://en.wikipedia.org/wiki/Miller_Puckette), author of [Pure Data](https://en.wikipedia.org/wiki/Pure_Data) software.
+
+[Link to online book](http://msp.ucsd.edu/techniques.htm)
