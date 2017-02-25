@@ -28,7 +28,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 
 | Number | Instrument name            | Status         | Comments |
 | ------:| -------------------------- | -------------- | -------- |
-|     17 | Drawbar Organ              | In development |          |
+|     17 | Drawbar Organ              | **Done**       |          |
 |     18 | Percussive Organ           | In development |          |
 |     19 | Rock Organ                 | In development |          |
 |     20 | Church Organ               | **Done**       | Synthesized |
