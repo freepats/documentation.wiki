@@ -7,3 +7,8 @@ File format information backed up at archive.org from the no longer available wo
 SFZ is a format for creating musical instruments for sample-based synthesizers, based on text file description.
 
 [Link to documentation for version 1 of SFZ](http://www.sfzformat.com/legacy/)
+
+## Adventure Kid Research & Technology (AKRT)
+Audio Waveform packs that can be loaded into trackers and synthesizers.
+
+[Link to Archives](https://www.adventurekid.se/akrt/)
