@@ -101,7 +101,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     69 | Oboe                       |                |
 |     70 | English Horn               |                |
 |     71 | Bassoon                    |                |
-|     72 | Clarinet                   | In development |
+|     72 | Clarinet                   | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
