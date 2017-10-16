@@ -93,3 +93,8 @@ Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
 Pure Data embeddable audio synthesis library.
 
 [Link to library and documentation](http://libpd.cc/about/)
+
+## WaoN
+This program is Wave-to-Notes transcriber.
+
+[Link to program](http://waon.sourceforge.net/)
