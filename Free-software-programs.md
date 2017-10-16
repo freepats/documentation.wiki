@@ -97,4 +97,4 @@ Pure Data embeddable audio synthesis library.
 ## WaoN
 This program is Wave-to-Notes transcriber.
 
-[Link to program](http://waon.sourceforge.net/)
+[Link to source](http://waon.sourceforge.net/)
