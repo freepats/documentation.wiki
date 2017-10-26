@@ -100,6 +100,6 @@ This program is Wave-to-Notes transcriber.
 [Link to source](http://waon.sourceforge.net/)
 
 ## Ardour
-This program records, edits, mixes and masters audio and MIDI projects
+This program records, edits, mixes and masters audio and MIDI projects.
 
 [Link to program](http://ardour.org/)
