@@ -21,4 +21,5 @@ Book by [Miller Puckette](https://en.wikipedia.org/wiki/Miller_Puckette), author
 
 ## The Scientist & Engineer's Guide to Digital Signal Processing, 1999
 This book provides a practical introduction to Digital Signal Processing.
+
 [Link to book](http://www.analog.com/en/education/education-library/scientist_engineers_guide.html)
