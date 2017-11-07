@@ -18,3 +18,6 @@ Tutorial on creating music using ABC notation and TiMidity++
 Book by [Miller Puckette](https://en.wikipedia.org/wiki/Miller_Puckette), author of [Pure Data](https://en.wikipedia.org/wiki/Pure_Data) software.
 
 [Link to online book](http://msp.ucsd.edu/techniques.htm)
+
+## The Scientist & Engineer's Guide to Digital Signal Processing, 1999
+[Link to book](http://www.analog.com/en/education/education-library/scientist_engineers_guide.html)
