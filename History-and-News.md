@@ -2,6 +2,10 @@
 
 Tyler Dence sent a few emails through the [FreePats mailing list](http://lists.zenvoid.org/listinfo.cgi/freepats-zenvoid.org), about recording a clarinet and creating a sound bank. A few days later the clarinet is uploaded and it has become instrument #72 in the new FreePats GM sound bank.
 
+## 2017.07.11
+
+A [hang](https://en.wikipedia.org/wiki/Hang_(instrument)) was recorded at the [Medialab-Prado](http://medialab-prado.es/) auditorium in Madrid (Spain). The hang is not in the General MIDI sound set, but it constitutes a nice standalone addition to the collection.
+
 ## 2017.02.17
 
 On February 14th of 2017 there was an event in the auditorium of [Medialab-Prado](http://medialab-prado.es/) center in Madrid (Spain), celebrating the "I love Free Software" day proposed by the [FSFE](https://fsfe.org/). Among many talks and free software communities, FreePats was invited to present its project and show a demonstration of free sound banks to the public.
