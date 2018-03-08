@@ -107,7 +107,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 | ------:| -------------------------- | -------------- |
 |     73 | Piccolo                    |                |
 |     74 | Flute                      |                |
-|     75 | Recorder                   |                |
+|     75 | Recorder                   | In development |
 |     76 | Pan Flute                  |                |
 |     77 | Blown Bottle               |                |
 |     78 | Shakuhachi                 |                |
