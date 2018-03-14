@@ -1,3 +1,7 @@
+## 2018.03.14
+
+A sample pack of a [jaw harp](https://en.wikipedia.org/wiki/Jew%27s_harp) is uploaded to the FreePats archive, by courtesy of Eugene Vlaskin, who recorded and sent it to the FreePats project.
+
 ## 2017.08.16
 
 Tyler Dence sent a few emails through the [FreePats mailing list](http://lists.zenvoid.org/listinfo.cgi/freepats-zenvoid.org), about recording a clarinet and creating a sound bank. A few days later the clarinet is uploaded and it has become instrument #72 in the new FreePats GM sound bank.
