@@ -8,15 +8,13 @@ You will need different notes of the instrument, from the lowest to the highest 
 
 The correct number of samples will depend on the instrument. If there are too little samples, the synthesizer will have to strech them too much and they will start to sound like if they were slow motion, which is an indication that more samples are needed.
 
-Some instruments will sound good with 1 or 2 samples per octave, but others will require 4 or more (it may happen when the instrument have lots of harmonics, metallic sounds, or contains displaced or slightly out of tune harmonics).
-
-A fast and useful way to test the samples is to use a graphical soundfont editor (swami, for example), place a few samples and play the scale upwards and downwards. Transition should be smooth. If you notice a "jump" in the sound when the player switches from one sample to another, then it is an indication thay mores samples are needed.
+Some instruments will sound good with only 2 samples per octave, but others will require 4 or even all of its individual notes (it may happen when the instrument produce fixed harmonics or frequencies which are not proportional to the base note).
 
 ## High quality sound banks
 
-If you are building a hight quality sound bank, and have enough free time to spend, you can always record each individual note (possibly several times). Later, it will be easy to create different size soundfonts with them.
+If you are building a high quality sound bank, and have enough free time to spend, you can always record each individual note (possibly several times). Several sound banks with different sizes can be created later with the same sample set.
 
-Some instruments (grand piano, guitars...) will sound more natural if they have each note sampled individually. Notes will sound slightly different to each other. Sometimes the same note can be recorded and included several times so the synthesizer can choose a random sample each time the same note is played. This is more important for percussion instruments to avoid the "machine gun" effect, our ears will detect repetitions very easily and they will appear artificial.
+Some instruments (grand piano, guitars...) will sound more natural if they have each note sampled individually. Sometimes the same note can be recorded and included several times, so the synthesizer can choose a random sample each time the same note is played. This is more important for percussion instruments to avoid the "machine gun" effect, our ears will detect repetitions very easily and they will appear artificial.
 
 ## Velocity layers
 
@@ -30,4 +28,4 @@ You may want to record two velocity layers (medium and strong), or maybe more, i
 
 Some instruments will have a natural decay of the sound, think for example a piano. These are usually the easier to create, just record the whole note duration until it is completely silent. Large sound banks can include full note decays, and smaller sound banks could use trimmed down samples.
 
-Other instruments don't have a natural decay, think for example an organ, wind or bowed string instruments. They usually require loops that can be created later with software. During the recording process you only needed worry about recording around 10 seconds of each sample, processing will be done at a later time.
+Other instruments don't have a natural decay, think for example an organ, wind or bowed string instruments. They usually require loops that can be created later with software. During the recording process you only needed worry about recording a few seconds of each sample, processing will be done at a later time.
