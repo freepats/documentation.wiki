@@ -34,6 +34,6 @@ Links to free sound sample resources.
 [Link to wiki](http://wiki.laptop.org/go/Free_sound_samples)
 
 ## Titanic Soundfont
-Public domain, high quality MIDI soundfont by Luke Sena.
+High quality MIDI soundfont by Luke Sena. Please note that, while it is labeled as "public domain", the included LICENSE file contradicts it and [reveals that it is actually non-free](http://freepats.zenvoid.org/other-sample-libraries.html#Titanic).
 
 [Link to Arch Linux archive](https://aur.archlinux.org/packages/soundfont-titanic/)
