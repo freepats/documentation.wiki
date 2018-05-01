@@ -1,6 +1,6 @@
 When an instrument is marked as "In development" in the tables below, it usually means that someone is working on it or that we already got the raw recordings but they are not processed nor uploaded yet.
 
-Creating alternatives for instruments already completed are welcome, but missing instruments are preferred. If you want to start working on a missing instrument please send a message on the FreePats mailing list.
+Creating alternatives for instruments already completed are welcome, but missing instruments are preferred. If you want to start working on a missing instrument please send a message on the [FreePats mailing list](http://lists.zenvoid.org/listinfo.cgi/freepats-zenvoid.org).
 
 ## FreePats 2.0 General MIDI Sound Set
 
