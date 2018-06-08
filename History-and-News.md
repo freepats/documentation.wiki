@@ -1,3 +1,7 @@
+## 2018.05.20
+
+The is now a [wooden recorder](http://freepats.zenvoid.org/Wind/flute-family.html#Recorder1) in the FreePats archive, it will become instrument #75 (Recorder) in our General MIDI sound bank. Samples were performed and sent by Eugene Vlaskin. A small sound bank is published, and a bigger one with more samples should be available later.
+
 ## 2018.03.14
 
 A sample pack of a [jaw harp](https://en.wikipedia.org/wiki/Jew%27s_harp) is uploaded to the FreePats archive, by courtesy of Eugene Vlaskin, who recorded and sent it to the FreePats project.
