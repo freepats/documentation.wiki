@@ -90,7 +90,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     61 | French Horn                |                |
 |     62 | Brass Section              |                |
 |     63 | Synth Brass 1              | **Done**       |
-|     64 | Synth Brass 2              |                |
+|     64 | Synth Brass 2              | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
@@ -107,7 +107,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 | ------:| -------------------------- | -------------- |
 |     73 | Piccolo                    |                |
 |     74 | Flute                      |                |
-|     75 | Recorder                   | In development |
+|     75 | Recorder                   | **Done**       |
 |     76 | Pan Flute                  |                |
 |     77 | Blown Bottle               |                |
 |     78 | Shakuhachi                 |                |
