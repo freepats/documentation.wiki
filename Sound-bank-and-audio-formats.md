@@ -17,3 +17,8 @@ Audio Waveform packs that can be loaded into trackers and synthesizers.
 High quality, free to use sound effects and sound packs.
 
 [Link to Archives](https://freetousesounds.com/)
+
+## SoundCC0
+SoundCC0 is a website for music lovers and game developers to find musics that comes under CC0 licence.
+
+[Link to Archives][https://soundcco.com]
