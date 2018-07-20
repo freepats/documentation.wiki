@@ -13,6 +13,6 @@ Audio Waveform packs that can be loaded into trackers and synthesizers.
 
 [Link to Archives](https://www.adventurekid.se/akrt/)
 
-### Free to Use Sounds
+## Free to Use Sounds
 High quality, free to use sound effects and sound packs.
 [Link to Archives](https://freetousesounds.com/)
