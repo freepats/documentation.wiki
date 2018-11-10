@@ -1,3 +1,7 @@
+## 2018.11.10
+
+FreePats is launching [a Patreon campaign](https://www.patreon.com/freepats) today. During years, everything has been financed by our own resources and contributor's free time. Things evolved steady, but very slow. It's the first time that we try to give a boost to FreePats with user supported donations, and we are excited to try new ways to advance. If there is any income, it will be invested in the project itsef, making it advance faster. If we could rent professional studios, hire expert musicians and technicians, the quality of our provided content will also improve. If the campaign is not successful and there is no income, I will personally continue paying for the costs of servers and we will continue to work like before. Slow as ever, but FreePats will continue in either case, you can rest assured.
+
 ## 2018.05.20
 
 The is now a [wooden recorder](http://freepats.zenvoid.org/Wind/flute-family.html#Recorder1) in the FreePats archive, it will become instrument #75 (Recorder) in our General MIDI sound bank. Samples were performed and sent by Eugene Vlaskin. A small sound bank is published, and a bigger one with more samples should be available later.
