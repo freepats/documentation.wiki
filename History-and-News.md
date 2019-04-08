@@ -1,3 +1,12 @@
+## 2019.04.08
+
+On January 2019 we had a sampling session with Xavimart (Javier), a musician that maintains a collection of musical instruments from many places around the world. He granted us access to his collection and helped with the performance and recording for all day long.
+
+![](Images/World-instruments-20190103.jpg)
+
+We were recording a few percussion and wind sounds, mainly for an African themed videogame that we are working on. Some of them will be included on a percussion sound kit for Hydrogen Drum Machine that we are assembling for FreePats. A kalimba was recorded again. We recorded a kalimba before, which we used, but it was never turned into a sound bank. It could be released when we finish to assemble its sound bank, in the not too distant future (hopefully).
+
+
 ## 2018.11.10
 
 FreePats is launching [a Patreon campaign](https://www.patreon.com/freepats) today. During years, everything has been financed by our own resources and contributor's free time. Things evolved steady, but very slow. It's the first time that we try to give a boost to FreePats with user supported donations, and we are excited to try new ways to advance. If there is any income, it will be invested in the project itsef, making it advance faster. If we could rent professional studios, hire expert musicians and technicians, the quality of our provided content will also improve. If the campaign is not successful and there is no income, I will personally continue paying for the costs of servers and we will continue to work like before. Slow as ever, but FreePats will continue in either case, you can rest assured.
