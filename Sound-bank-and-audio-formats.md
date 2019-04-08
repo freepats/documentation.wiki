@@ -21,4 +21,4 @@ High quality, free to use sound effects and sound packs.
 ## SoundCC0
 SoundCC0 is a website for music lovers and game developers to find musics that comes under CC0 licence.
 
-[Link to Archives][https://soundcco.com]
+[Link to Archives](https://soundcco.com)
