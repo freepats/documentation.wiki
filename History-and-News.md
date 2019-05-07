@@ -1,6 +1,6 @@
 ## 2019.04.22
 
-The [world percussion drum kit](http://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html) is published. This is the first version, which only includes a few sounds, but it should be eventually expanded with many more.
+The [world percussion drum kit](http://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html) is published. This is the first version, which only includes a few sounds, but we prefer to publish it by small steps to avoid delaying it forever. It should be eventually expanded with many more.
 
 
 ## 2019.04.08
