@@ -1,3 +1,8 @@
+## 2019.04.22
+
+The [world percussion drum kit](http://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html) is published. This is the first version, which only includes a few sounds, but it should be eventually expanded with many more.
+
+
 ## 2019.04.08
 
 On January 2019 we had a sampling session with Xavimart (Javier), a musician that maintains a collection of musical instruments from many places around the world. He granted us access to his collection and helped with the performance and recording for all day long.
