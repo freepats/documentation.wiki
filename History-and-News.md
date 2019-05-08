@@ -1,7 +1,10 @@
+## 2019.04.30
+
+A new version of the [hang tuned in D minor](http://freepats.zenvoid.org/ChromaticPercussion/hang.html) is available. The most noticeable change is the addition of D5 notes in the Hydrogen drum kit, which were omitted in previous versions.
+
 ## 2019.04.22
 
 The [world percussion drum kit](http://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html) is published. This is the first version, which only includes a few sounds, but we prefer to publish it by small steps to avoid delaying it forever. It should be eventually expanded with many more.
-
 
 ## 2019.04.08
 
@@ -10,7 +13,6 @@ On January 2019 we had a sampling session with Xavimart (Javier), a musician tha
 ![](Images/World-instruments-20190103.jpg)
 
 We were recording a few percussion and wind sounds, mainly for an African themed videogame that we are working on. Some of them will be included on a percussion sound kit for Hydrogen Drum Machine that we are assembling for FreePats. A kalimba was recorded again. We recorded a kalimba before, which we used, but it was never turned into a sound bank. It could be released when we finish to assemble its sound bank, in the not too distant future (hopefully).
-
 
 ## 2018.11.10
 
