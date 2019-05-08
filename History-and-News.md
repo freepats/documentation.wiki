@@ -1,6 +1,6 @@
 ## 2019.04.30
 
-A new version of the [hang tuned in D minor](http://freepats.zenvoid.org/ChromaticPercussion/hang.html) is available. The most noticeable change is the addition of D5 notes in the Hydrogen drum kit, which were omitted in previous versions.
+A new version of the [hang tuned in D minor](http://freepats.zenvoid.org/ChromaticPercussion/hang.html) is available. The most noticeable change is the addition of D5 notes in the drum kit for Hydrogen, which were omitted in previous versions.
 
 ## 2019.04.22
 
