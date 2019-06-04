@@ -1,3 +1,7 @@
+## 2019.05.31
+
+A [kalimba](http://freepats.zenvoid.org/Ethnic/kalimba.html) has been added to our sound bank collection. It was recorded months ago, but we finally managed to produce a sound bank for it.
+
 ## 2019.04.30
 
 A new version of the [hang tuned in D minor](http://freepats.zenvoid.org/ChromaticPercussion/hang.html) is available. The most noticeable change is the addition of D5 notes in the drum kit for Hydrogen, which were omitted in previous versions.
