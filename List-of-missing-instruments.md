@@ -153,7 +153,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    106 | Banjo                      |                |
 |    107 | Shamisen                   |                |
 |    108 | Koto                       |                |
-|    109 | Kalimba                    | ** Done **     |
+|    109 | Kalimba                    | **Done**       |
 |    110 | Bag pipe                   |                |
 |    111 | Fiddle                     |                |
 |    112 | Shanai                     |                |
