@@ -8,6 +8,7 @@ FreePats is a project to create a free and open collection of digital instrument
 * [[List of missing instruments]]
 
 ## FreePats documentation
+* [[How to record an instrument]]
 * [[How to create an SFZ sound bank]]
 
 ## Additional documentation and external links
