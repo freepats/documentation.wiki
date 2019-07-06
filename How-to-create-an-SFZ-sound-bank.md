@@ -42,7 +42,7 @@ The _samples_ directory contains all samples in WAV format. The name of those fi
  sample=samples/G2.wav
 ```
 
-Lines starting with **//+** are special instructions that will help our software to automatically process and convert the sound bank to other formats. Lines starting with **//** are just comments, and they will be ignored by other SFZ programs.
+Lines starting with **//+** are special instructions that will help our software to automatically process and convert the sound bank to other formats. Lines starting with **//** (including **//+**) are just comments, and they will be ignored by other SFZ programs.
 
 If the instrument does not contain loops, the instructions *loop_mode*, *loop_start* and *loop_end* should be removed.
 
