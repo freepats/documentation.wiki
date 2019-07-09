@@ -21,15 +21,17 @@ The _samples_ directory contains all samples in WAV format. The name of those fi
 
 ## Examples
 
+### Basic
+
 ```
 //+ Name: Glass harmonica
 //+ Date: 2019-07-05
 
 <global>
  ampeg_release=0.8
+ loop_mode=loop_continuous
 
 <group>
- loop_mode=loop_continuous
 <region>
  lokey=36 hikey=40
  pitch_keycenter=38
@@ -48,4 +50,75 @@ If the instrument does not contain loops, the instructions *loop_mode*, *loop_st
 
 A complete instrument will usually have many more _regions_, one for each sample.
 
-**To do: velocity layers, round-robin samples, advanced features...**
+### Velocity layers
+
+```
+//+ Name: Baroque guitar
+//+ Date: 2019-07-09
+
+<global>
+ ampeg_release=0.9
+
+<group>
+ lovel=0 hivel=80
+<region>
+ lokey=36 hikey=40
+ pitch_keycenter=38
+ sample=samples/D2v1.wav
+<region>
+ lokey=41 hikey=45
+ pitch_keycenter=43
+ sample=samples/G2v1.wav
+
+<group>
+ lovel=81 hivel=127
+<region>
+ lokey=36 hikey=40
+ pitch_keycenter=38
+ sample=samples/D2v2.wav
+<region>
+ lokey=41 hikey=45
+ pitch_keycenter=43
+ sample=samples/G2v2.wav
+```
+
+### Round-robin samples
+
+```
+//+ Name: Chromatic drums
+//+ Date: 2019-07-09
+
+<global>
+ ampeg_release=1.5
+
+<group>
+ //+ RandomRegion: Yes
+ lokey=36 hikey=40
+ pitch_keycenter=38
+ seq_length=2
+<region>
+ seq_position=1
+ sample=samples/D2_01.wav
+<region>
+ seq_position=2
+ sample=samples/D2_02.wav
+
+<group>
+ //+ RandomRegion: Yes
+ lokey=41 hikey=45
+ pitch_keycenter=43
+ seq_length=3
+<region>
+ seq_position=1
+ sample=samples/G2_01.wav
+<region>
+ seq_position=2
+ sample=samples/G2_02.wav
+<region>
+ seq_position=3
+ sample=samples/G2_03.wav
+```
+
+## Advanced features
+
+**To do**
