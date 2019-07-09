@@ -119,9 +119,9 @@ A complete instrument will usually have many more _regions_, one for each sample
  sample=samples/G2_03.wav
 ```
 
-When the special instruction **//+ RandomRegion: Yes** is placed inside a group, it means that its following regions are meant to be played in random or sequential (round-robin) way, but only one should be chosen each time. It can be achieved within SFZ sound banks by using *seq_length* / *seq_position* for round-robin selection, or *lorand* / *hirand* for random selection.
+When the special instruction **//+ RandomRegion: Yes** is placed inside a group, it means that its following regions are meant to be played in random or sequential (round-robin) way, but only one should be chosen each time. It can be achieved within SFZ sound banks by using *seq_length* + *seq_position* for round-robin selection, or *lorand* + *hirand* for random selection.
 
-When converting the sound bank to other formats like the SF2, which don't support those features, FreePats' tools will try to simulate a slight randomness by creating many velocity layers with a different sample on each one.
+When converting the sound bank to other formats as SF2, which don't support those features, FreePats' tools try to simulate a slight randomness by creating many velocity layers with a different sample on each one.
 
 ## Advanced features
 
