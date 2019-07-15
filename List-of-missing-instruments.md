@@ -29,8 +29,8 @@ Creating alternatives for instruments already completed are welcome, but missing
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
 |     17 | Drawbar Organ              | **Done**       |
-|     18 | Percussive Organ           | In development |
-|     19 | Rock Organ                 | In development |
+|     18 | Percussive Organ           | **Done**       |
+|     19 | Rock Organ                 | **Done**       |
 |     20 | Church Organ               | **Done**       |
 |     21 | Reed Organ                 |                |
 |     22 | Accordion                  |                |
