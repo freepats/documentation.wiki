@@ -1,6 +1,6 @@
 As our archive of samples grows, it's easier and faster if we could automate some tasks. For example, automatically update all sound bank formats when a small fix is made in one sample. It is also more easy to maintain combined sounds sets (like the General MIDI set) if their sources can be automatically processed.
 
-[FreePats' tools](https://github.com/zenvoid/SF-Tools) are not yet completed, but they can be used already to convert SFZ sound banks to other formats. There is an experimental version in the works, which will further expand the automation and handling of sound banks.
+[FreePats' tools](https://github.com/freepats/freepats-tools) are not yet completed, but they can be used already to convert SFZ sound banks to other formats. There is an experimental version in the works, which will further expand the automation and handling of sound banks.
 
 This document provides some information to create sound banks in the preferred _source_ format. If you want to contribute something in other format, please don't let these instructions block you, they are not mandatory. Someone can later extract and create a SFZ with your samples.
 
