@@ -209,8 +209,8 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    57 | Crash Cymbal 2         | **Done**       |
 |    58 | Vibra-slap             |                |
 |    59 | Ride Cymbal 2          | **Done**       |
-|    60 | High Bongo             |                |
-|    61 | Low Bongo              |                |
+|    60 | High Bongo             | **Done**       |
+|    61 | Low Bongo              | **Done**       |
 |    62 | Mute Hi Conga          |                |
 |    63 | Open Hi Conga          |                |
 |    64 | Low Conga              |                |
