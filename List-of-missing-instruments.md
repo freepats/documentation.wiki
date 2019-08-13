@@ -134,7 +134,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     93 | Pad 5 (bowed)              | **Done**       |
 |     94 | Pad 6 (metallic)           | In development |
 |     95 | Pad 7 (halo)               | In development |
-|     96 | Pad 8 (sweep)              | In development |
+|     96 | Pad 8 (sweep)              | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
