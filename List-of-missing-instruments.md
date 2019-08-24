@@ -188,7 +188,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    36 | Bass Drum 1            |                |
 |    37 | Side Stick             | **Done**       |
 |    38 | Acoustic Snare         | **Done**       |
-|    39 | Hand clap              |                |
+|    39 | Hand clap              | **Done**       |
 |    40 | Electric Snare         |                |
 |    41 | Low Floor Tom          | **Done**       |
 |    42 | Closed Hi-hat          | **Done**       |
