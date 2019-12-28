@@ -2,6 +2,8 @@
 
 [Glass](http://freepats.zenvoid.org/ChromaticPercussion/glass.html) instrument is ready. It's made from glasses of water tuned into chromatic sounds. It was recorded on October 2019, initially as an example for a workshop in Medialab-Prado. It turned out more interesting than expected and it's now transformed into a sound bank.
 
+![](Images/Glasses-of-water.jpg)
+
 ## 2019.05.31
 
 A [kalimba](http://freepats.zenvoid.org/Ethnic/kalimba.html) has been added to our sound bank collection. It was recorded months ago, but we finally managed to produce a sound bank for it.
