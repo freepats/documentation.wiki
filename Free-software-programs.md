@@ -1,37 +1,103 @@
-## Swami - SoundFont editor
-Software for editing, managing and playing musical instruments for MIDI music composition. The editor is currently focused on the sf2 format. Uses FluidSynth as its playing engine.
+## abcm2ps
+Convert ABC notation to Postscript sheet music for printing.  One can even add guitar tablature using special fonts.
 
-[Link to Swami web page](http://www.swamiproject.org/)
+[Link to abcm2ps web page](http://moinejf.free.fr/)
 
-## Polyphone - SoundFont editor
-Software for creating and editing a musical instrument based on samples, using the sf2 format. It has been designed to efficiently deal with big sets of instruments involving a large amount of data.
+## abcmidi
+Convert ABC notation (which can be created in any text editor) to midi and back again.
 
-[Link to Polyphone web page](http://www.polyphone-soundfonts.com/)
+[Link to abcmidi web page](http://abc.sourceforge.net/abcMIDI/)
 
-## FluidSynth - Software synthesizer
-Real-time software synthesizer based on the SoundFont 2 specifications. It does not have a graphical user interface (though there are independend applications that provide one). Several applications utilize it and it has even found its way onto embedded systems and some mobile apps.
+## Ardour
+This program records, edits, mixes and masters audio and MIDI projects.
 
-[Link to FluidSynth web page](http://www.fluidsynth.org/)
-
-## Hydrogen - Drum machine
-Advanced drum machine. It's main goal is to bring professional yet simple and intuitive pattern-based drum programming. It uses its own drumkit format and have an integrated editor to modify and create new drum kits.
-
-[Link to Hydrogen Wiki](https://github.com/hydrogen-music/hydrogen/wiki)
-
-## DrumGizmo - High quality drum composer
-Multichannel multilayered drum plugin and stand-alone application. It enables you to compose drums in midi and mix them with a multichannel approach. It is comparable to that of mixing a real drumkit that has been recorded with a multimic setup.
-
-[Link to DrumGizmo web page](http://www.drumgizmo.org/)
+[Link to program](http://ardour.org/)
 
 ## Audacity - Audio recording and editing
 Multi-track audio editor and recorder. It can be used to record real instruments and create sound samples.
 
 [Link to Audacity web page](http://www.audacityteam.org/)
 
+## DrumGizmo - High quality drum composer
+Multichannel multilayered drum plugin and stand-alone application. It enables you to compose drums in midi and mix them with a multichannel approach. It is comparable to that of mixing a real drumkit that has been recorded with a multimic setup.
+
+[Link to DrumGizmo web page](http://www.drumgizmo.org/)
+
+## ffmpg
+A complete, cross-platform solution to record, convert and stream audio and video. 
+
+[Link to ffmpg web site](https://ffmpeg.org/)
+
+## FLTK Midi Keyboard
+On screen Midi Keyboard using FLTK GUI library and rtmidi MIDI library.
+
+[Link to FL_MIDIKeyboard source at github](https://github.com/ncassetta/Fl_MIDIKeyboard)
+
+## FluidSynth - Software synthesizer
+Real-time software synthesizer based on the SoundFont 2 specifications. It does not have a graphical user interface (though there are independend applications that provide one). Several applications utilize it and it has even found its way onto embedded systems and some mobile apps.
+
+[Link to FluidSynth web page](http://www.fluidsynth.org/)
+
+## gramofile
+Records/plays audio and has audio filtering to remove noise.
+
+[Link to gramofile web site](http://www.opensourcepartners.nl/~costar/gramofile/)
+
+## GT
+Midi utilities with GUS support
+
+[Link to source](http://pkgs.fedoraproject.org/repo/pkgs/gt/gt-0.4-clean.tar.gz/d595e464e6403f4bd8c3cfc7c42b2aec/)
+
+## GUS patch tools
+Gus patch utilities based on timidity-tools.
+
+[Link to source](http://www.squeep.com/~steve/guspatch-tools-0.1.tar.bz2)
+
+## Hydrogen - Drum machine
+Advanced drum machine. It's main goal is to bring professional yet simple and intuitive pattern-based drum programming. It uses its own drumkit format and have an integrated editor to modify and create new drum kits.
+
+[Link to Hydrogen Wiki](https://github.com/hydrogen-music/hydrogen/wiki)
+
+## libPD
+Pure Data embeddable audio synthesis library.
+
+[Link to library and documentation](http://libpd.cc/about/)
+
+## LMMS
+
+This program is a  free cross-platform Digital Audio Workstation. It supports the creation of melodies and beats, the synthesis and mixing of sounds, and arranging of samples.
+
+[Link to program](https://github.com/LMMS/lmms)
+
 ## MilkyTracker 
 Create and listen to mod and xm files.
 
 [Link to MilkyTracker web page](http://milkytracker.org/)
+
+## PaulStretch
+Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
+
+[Link to program](http://hypermammut.sourceforge.net/paulstretch/)
+
+## Polyphone - SoundFont editor
+Software for creating and editing a musical instrument based on samples, using the sf2 format. It has been designed to efficiently deal with big sets of instruments involving a large amount of data.
+
+[Link to Polyphone web page](http://www.polyphone-soundfonts.com/)
+
+## SDL Widgets examples
+Various audio programs including BigBand for music composition, SDL Widgets examples to make and edit waveforms and a synthesizer for Android devices.
+
+[Link to SDL Widgets based programs](http://members.chello.nl/w.boeke/)
+
+## sox - SOund eXchange
+Swiss army knife of sound processing programs.  Audio conversion utilities.
+
+[Link to sox web page](http://sox.sourceforge.net/)
+
+## Swami - SoundFont editor
+Software for editing, managing and playing musical instruments for MIDI music composition. The editor is currently focused on the sf2 format. Uses FluidSynth as its playing engine.
+
+[Link to Swami web page](http://www.swamiproject.org/)
 
 ## TiMidity++
 Midi player. Can convert midi to wave files. Can play midi files over network. 
@@ -39,73 +105,8 @@ Play midi files in archives. Can use GUS patches and soundfonts for voice data. 
 
 [Link to TiMidity++ web page](http://timidity.sourceforge.net/)
 
-## abcmidi
-Convert ABC notation (which can be created in any text editor) to midi and back again.
-
-[Link to abcmidi web page](http://abc.sourceforge.net/abcMIDI/)
-
-## abcm2ps
-Convert ABC notation to Postscript sheet music for printing.  One can even add guitar tablature using special fonts.
-
-[Link to abcm2ps web page](http://moinejf.free.fr/)
-
-## sox - SOund eXchange
-Swiss army knife of sound processing programs.  Audio conversion utilities.
-
-[Link to sox web page](http://sox.sourceforge.net/)
-
-## ffmpg
-A complete, cross-platform solution to record, convert and stream audio and video. 
-
-[Link to ffmpg web site](https://ffmpeg.org/)
-
-## gramofile
-Records/plays audio and has audio filtering to remove noise.
-
-[Link to gramofile web site](http://www.opensourcepartners.nl/~costar/gramofile/)
-
-## FLTK Midi Keyboard
-On screen Midi Keyboard using FLTK GUI library and rtmidi MIDI library.
-
-[Link to FL_MIDIKeyboard source at github](https://github.com/ncassetta/Fl_MIDIKeyboard)
-
-## SDL Widgets examples
-Various audio programs including BigBand for music composition, SDL Widgets examples to make and edit waveforms and a synthesizer for Android devices.
-
-[Link to SDL Widgets based programs](http://members.chello.nl/w.boeke/)
-
-## GUS patch tools
-Gus patch utilities based on timidity-tools.
-
-[Link to source](http://www.squeep.com/~steve/guspatch-tools-0.1.tar.bz2)
-
-## GT
-Midi utilities with GUS support
-
-[Link to source](http://pkgs.fedoraproject.org/repo/pkgs/gt/gt-0.4-clean.tar.gz/d595e464e6403f4bd8c3cfc7c42b2aec/)
-
-## PaulStretch
-Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
-
-[Link to program](http://hypermammut.sourceforge.net/paulstretch/)
-
-## libPD
-Pure Data embeddable audio synthesis library.
-
-[Link to library and documentation](http://libpd.cc/about/)
-
 ## WaoN
 This program is Wave-to-Notes transcriber.
 
 [Link to source](http://waon.sourceforge.net/)
 
-## Ardour
-This program records, edits, mixes and masters audio and MIDI projects.
-
-[Link to program](http://ardour.org/)
-
-## LMMS
-
-This program is a  free cross-platform Digital Audio Workstation. It supports the creation of melodies and beats, the synthesis and mixing of sounds, and arranging of samples.
-
-[Link to program](https://github.com/LMMS/lmms)
