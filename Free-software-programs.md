@@ -103,3 +103,9 @@ This program is Wave-to-Notes transcriber.
 This program records, edits, mixes and masters audio and MIDI projects.
 
 [Link to program](http://ardour.org/)
+
+## LMMS
+
+This program is a  free cross-platform Digital Audio Workstation. It supports the creation of melodies and beats, the synthesis and mixing of sounds, and arranging of samples.
+
+[Link to program](https://github.com/LMMS/lmms)
