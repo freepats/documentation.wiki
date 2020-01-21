@@ -193,7 +193,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    41 | Low Floor Tom          | **Done**       |
 |    42 | Closed Hi-hat          | **Done**       |
 |    43 | High Floor Tom         | **Done**       |
-|    44 | Pedal Hi-hat           |                |
+|    44 | Pedal Hi-hat           | **Done**       |
 |    45 | Low Tom                | **Done**       |
 |    46 | Open Hi-hat            | **Done**       |
 |    47 | Low-Mid Tom            | **Done**       |
