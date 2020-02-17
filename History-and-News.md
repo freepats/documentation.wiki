@@ -1,3 +1,7 @@
+## 2019.02.12
+
+We now have a [Ocarina](http://freepats.zenvoid.org/Wind/ocarina.html#Ocarina1) sound bank, and it became the instrument #80 in the General MIDI sound set.
+
 ## 2019.12.28
 
 [Glass](http://freepats.zenvoid.org/ChromaticPercussion/glass.html) instrument is ready. It's made from glasses of water tuned into chromatic sounds. It was recorded on October 2019, initially as an example for a workshop in Medialab-Prado. It turned out more interesting than expected and it's now transformed into a sound bank.
