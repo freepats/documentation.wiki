@@ -112,7 +112,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     77 | Blown Bottle               |                |
 |     78 | Shakuhachi                 |                |
 |     79 | Whistle                    |                |
-|     80 | Ocarina                    |                |
+|     80 | Ocarina                    | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
