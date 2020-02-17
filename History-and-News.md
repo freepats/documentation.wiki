@@ -1,6 +1,6 @@
 ## 2019.02.12
 
-We now have a [Ocarina](http://freepats.zenvoid.org/Wind/ocarina.html#Ocarina1) sound bank, and it became the instrument #80 in the General MIDI sound set.
+We now have a [ocarina](http://freepats.zenvoid.org/Wind/ocarina.html#Ocarina1) sound bank, and it became the ocarina (program #80) in FreePats' General MIDI sound set. It was recorded from a real ocarina thanks to Xavimart, and after that it took a lot of time to process the raw recordings, but it was worth it.
 
 ## 2019.12.28
 
