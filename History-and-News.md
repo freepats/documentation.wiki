@@ -48,11 +48,11 @@ Tyler Dence sent a few emails through the [FreePats mailing list](http://lists.z
 
 ## 2017.07.11
 
-A [hang](https://en.wikipedia.org/wiki/Hang_(instrument)) was recorded at the [Medialab-Prado](http://medialab-prado.es/) auditorium in Madrid (Spain). The hang is not in the General MIDI sound set, but it constitutes a nice standalone addition to the collection.
+A [hang](https://en.wikipedia.org/wiki/Hang_(instrument)) was recorded at the [Medialab-Prado](https://www.medialab-prado.es/en/medialab) auditorium in Madrid (Spain). The hang is not in the General MIDI sound set, but it constitutes a nice standalone addition to the collection.
 
 ## 2017.02.17
 
-On February 14th of 2017 there was an event in the auditorium of [Medialab-Prado](http://medialab-prado.es/) center in Madrid (Spain), celebrating the "I love Free Software" day proposed by the [FSFE](https://fsfe.org/). Among many talks and free software communities, FreePats was invited to present its project and show a demonstration of free sound banks to the public.
+On February 14th of 2017 there was an event in the auditorium of [Medialab-Prado](https://www.medialab-prado.es/en/medialab) center in Madrid (Spain), celebrating the "I love Free Software" day proposed by the [FSFE](https://fsfe.org/). Among many talks and free software communities, FreePats was invited to present its project and show a demonstration of free sound banks to the public.
 
 At the end of the presentation, we told the audience that they could help us to record the General MIDI instrument number 127 (Applause), which will be subsequently published under a free license and included
 in the new FreePats GM sound bank. The wonderful people at the auditorium gifted us with an impressive applause that has become our GM instrument #127.
