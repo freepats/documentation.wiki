@@ -185,11 +185,11 @@ Creating alternatives for instruments already completed are welcome, but missing
 | Note# | Instrument Name        | Status         |
 | -----:| ---------------------- | -------------- |
 |    35 | Acoustic Bass Drum     | **Done**       |
-|    36 | Bass Drum 1            |                |
+|    36 | Bass Drum 1            | **Done**       |
 |    37 | Side Stick             | **Done**       |
 |    38 | Acoustic Snare         | **Done**       |
 |    39 | Hand clap              | **Done**       |
-|    40 | Electric Snare         |                |
+|    40 | Electric Snare         | **Done**       |
 |    41 | Low Floor Tom          | **Done**       |
 |    42 | Closed Hi-hat          | **Done**       |
 |    43 | High Floor Tom         | **Done**       |
