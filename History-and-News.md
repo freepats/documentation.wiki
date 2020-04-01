@@ -1,3 +1,11 @@
+## 2020.04.01
+
+The global virus outbreak slightly altered our plans, as in most of the world, unfortunately. Medialab-Prado, the place where some of us meet, is temporary closed and we can only work from home, but nevertheless there are good news to announce: thanks to Piotr Barcz, who sampled his Francis Bacon piano, we can now enjoy a piano sound with an authentic honky-tonk tone. He sent the samples to us and we were working to create the sound bank, which is now [ready to download](http://freepats.zenvoid.org/Piano/honky-tonk-piano.html#PianoFB).
+
+The "honky-tonk" piano is the instrument #4 of the General MIDI standard. Previously, we had plans to simulate its particular sound by applying chorus filters to a normal piano, but thanks to Piotr, we now have an authentic one.
+
+![](Images/PianoFB.jpg)
+
 ## 2020.02.12
 
 We now have a [ocarina](http://freepats.zenvoid.org/Wind/ocarina.html#Ocarina1) sound bank, and it became the ocarina (program #80) in FreePats' General MIDI sound set. It was recorded from a real ocarina thanks to Xavimart, and after that it took a lot of time to process the raw recordings, but it was worth it.
