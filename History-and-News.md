@@ -1,8 +1,8 @@
 ## 2020.04.01
 
-The global virus outbreak slightly altered our plans, as in most of the world, unfortunately. Medialab-Prado, the place where some of us meet, is temporary closed and we can only work from home, but nevertheless there are good news to announce: thanks to Piotr Barcz, who sampled his Francis Bacon piano, we can now enjoy a piano sound with an authentic honky-tonk tone. He sent the samples to us and we were working to create the sound bank, which is now [ready to download](http://freepats.zenvoid.org/Piano/honky-tonk-piano.html#PianoFB).
+The global virus outbreak slightly altered our plans, as in most of the world, unfortunately. Medialab-Prado, the place where some of us meet, is temporary closed, but nevertheless there are good news to announce: thanks to Piotr Barcz, who sampled his Francis Bacon piano, we can now enjoy a piano sound with an authentic honky-tonk tone. He sent the samples to us and we were working to create the sound bank, which is now [ready to download](http://freepats.zenvoid.org/Piano/honky-tonk-piano.html#PianoFB).
 
-The "honky-tonk" piano is the instrument #4 of the General MIDI standard. Previously, we had plans to simulate its particular sound by applying chorus filters to a normal piano, but thanks to Piotr, we now have an authentic one.
+The "honky-tonk" piano is the instrument #4 of the General MIDI standard. Previously, we had plans to simulate its particular sound by applying chorus filters to a normal piano, because it's not easy to find a piano like this nowadays, but thanks to Piotr we now have an authentic one.
 
 ![](Images/PianoFB.jpg)
 
