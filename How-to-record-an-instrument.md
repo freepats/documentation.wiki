@@ -12,7 +12,7 @@ Some instruments will sound good with only 2 samples per octave, but others will
 
 ## High quality sound banks
 
-If you are building a high quality sound bank, and have enough free time to spend, you can always record each individual note (possibly several times). Several sound banks with different sizes can be created later with the same sample set.
+If you are building a high quality sound bank, and have enough free time to spend, you can always record each individual note (possibly several times). Sound banks with different sizes can be created later with the same sample set.
 
 Some instruments (grand piano, guitars...) will sound more natural if they have each note sampled individually. Sometimes the same note can be recorded and included several times, so the synthesizer can choose a random sample each time the same note is played. This is more important for percussion instruments to avoid the "machine gun" effect, our ears will detect repetitions very easily and they will appear artificial.
 
