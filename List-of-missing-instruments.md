@@ -201,7 +201,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    49 | Crash Cymbal 1         | **Done**       |
 |    50 | High Tom               | **Done**       |
 |    51 | Ride Cymbal 1          | **Done**       |
-|    52 | Chinese Cymbal         |                |
+|    52 | China Cymbal           | **Done**       |
 |    53 | Ride Bell              | **Done**       |
 |    54 | Tambourine             |                |
 |    55 | Splash Cymbal          |                |
