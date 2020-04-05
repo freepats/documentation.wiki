@@ -9,7 +9,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |      1 | Acoustic Grand Piano       | **Done**       |
 |      2 | Bright Acoustic Piano      | **Done**       |
 |      3 | Electric Grand Piano       |                |
-|      4 | Honky-tonk Piano           | In development |
+|      4 | Honky-tonk Piano           | **Done**       |
 |      5 | Electric Piano 1           | **Done**       |
 |      6 | Electric Piano 2           | **Done**       |
 |      7 | Harpsichord                |                |
