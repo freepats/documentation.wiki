@@ -203,7 +203,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    51 | Ride Cymbal 1          | **Done**       |
 |    52 | China Cymbal           | **Done**       |
 |    53 | Ride Bell              | **Done**       |
-|    54 | Tambourine             |                |
+|    54 | Tambourine             | **Done**       |
 |    55 | Splash Cymbal          |                |
 |    56 | Cowbell                | **Done**       |
 |    57 | Crash Cymbal 2         | **Done**       |
@@ -224,7 +224,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    72 | Long Whistle           |                |
 |    73 | Short Guiro            |                |
 |    74 | Long Guiro             |                |
-|    75 | Claves                 |                |
+|    75 | Claves                 | **Done**       |
 |    76 | Hi Wood Block          |                |
 |    77 | Low Wood Block         |                |
 |    78 | Mute Cuica             |                |
