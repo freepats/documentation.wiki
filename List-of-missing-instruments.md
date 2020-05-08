@@ -139,7 +139,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
 |     97 | FX 1 (rain)                |                |
-|     98 | FX 2 (soundtrack)          |                |
+|     98 | FX 2 (soundtrack)          | **Done**       |
 |     99 | FX 3 (crystal)             | **Done**       |
 |    100 | FX 4 (atmosphere)          |                |
 |    101 | FX 5 (brightness)          |                |
