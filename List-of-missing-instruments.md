@@ -145,7 +145,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    101 | FX 5 (brightness)          |                |
 |    102 | FX 6 (goblins)             |                |
 |    103 | FX 7 (echoes)              |                |
-|    104 | FX 8 (sci-fi)              |                |
+|    104 | FX 8 (sci-fi)              | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
