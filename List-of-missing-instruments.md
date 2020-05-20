@@ -130,7 +130,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     89 | Pad 1 (new age)            | **Done**       |
 |     90 | Pad 2 (warm)               | In development |
 |     91 | Pad 3 (polysynth)          | In development |
-|     92 | Pad 4 (choir)              |                |
+|     92 | Pad 4 (choir)              | **Done**       |
 |     93 | Pad 5 (bowed)              | **Done**       |
 |     94 | Pad 6 (metallic)           | In development |
 |     95 | Pad 7 (halo)               | In development |
