@@ -123,7 +123,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     85 | Lead 5 (charang)           | In development |
 |     86 | Lead 6 (voice)             |                |
 |     87 | Lead 7 (fifths)            | **Done**       |
-|     88 | Lead 8 (bass + lead)       |                |
+|     88 | Lead 8 (bass + lead)       | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
