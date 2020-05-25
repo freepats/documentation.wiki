@@ -1,6 +1,6 @@
 ## 2020.05.25
 
-During last weeks, a few electronic and synthesizer sound banks have been included in FreePats' archive. Due to the current situation, it continues to be difficult to travel and meet musicians, so it seems an opportunity to improve our electronic content until we can fully resume the acoustic instrument recordings.
+During last weeks, a few new electronic and synthesizer sound banks have been added to FreePats' archive. Due to the current situation, it continues to be difficult to travel and meet musicians, so it seems an opportunity to improve our electronic content until we can fully resume the acoustic instrument recordings.
 
 There is a new [Synthesizer Drum Kit](http://freepats.zenvoid.org/Percussion/electric-percussion.html#FSynthPercussion), and the following sound banks in the Synthesizer Lead, Pad and Effects categories:
 
