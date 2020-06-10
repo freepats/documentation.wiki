@@ -143,7 +143,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     99 | FX 3 (crystal)             | **Done**       |
 |    100 | FX 4 (atmosphere)          |                |
 |    101 | FX 5 (brightness)          |                |
-|    102 | FX 6 (goblins)             |                |
+|    102 | FX 6 (goblins)             | In development |
 |    103 | FX 7 (echoes)              |                |
 |    104 | FX 8 (sci-fi)              | **Done**       |
 
