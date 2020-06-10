@@ -180,7 +180,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    127 | Applause                   | **Done**       |
 |    128 | Gunshot                    |                |
 
-## FreePats 2.0 General MIDI Sound Set (percussion)
+## FreePats General MIDI Sound Set (percussion)
 
 | Note# | Instrument Name        | Status         |
 | -----:| ---------------------- | -------------- |
@@ -225,9 +225,9 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    73 | Short Guiro            | In development |
 |    74 | Long Guiro             | In development |
 |    75 | Claves                 | **Done**       |
-|    76 | Hi Wood Block          |                |
-|    77 | Low Wood Block         |                |
+|    76 | Hi Wood Block          | In development |
+|    77 | Low Wood Block         | In development |
 |    78 | Mute Cuica             |                |
 |    79 | Open Cuica             |                |
-|    80 | Mute Triangle          |                |
-|    81 | Open Triangle          |                |
+|    80 | Mute Triangle          | In development |
+|    81 | Open Triangle          | In development |
