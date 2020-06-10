@@ -2,7 +2,7 @@ When an instrument is marked as "In development" in the tables below, it usually
 
 Creating alternatives for instruments already completed are welcome, but missing instruments are preferred. If you want to start working on a missing instrument please send a message to freepats@zenvoid.org or the [FreePats' mailing list](http://lists.zenvoid.org/listinfo.cgi/freepats-zenvoid.org).
 
-## FreePats 2.0 General MIDI Sound Set
+## FreePats General MIDI Sound Set
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
@@ -12,18 +12,18 @@ Creating alternatives for instruments already completed are welcome, but missing
 |      4 | Honky-tonk Piano           | **Done**       |
 |      5 | Electric Piano 1           | **Done**       |
 |      6 | Electric Piano 2           | **Done**       |
-|      7 | Harpsichord                |                |
+|      7 | Harpsichord                | In development |
 |      8 | Clavinet                   |                |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
 |      9 | Celesta                    |                |
-|     10 | Glockenspiel               |                |
+|     10 | Glockenspiel               | In development |
 |     11 | Music Box                  |                |
 |     12 | Vibraphone                 |                |
-|     13 | Marimba                    |                |
-|     14 | Xylophone                  |                |
-|     15 | Tubular Bells              |                |
+|     13 | Marimba                    | In development |
+|     14 | Xylophone                  | In development |
+|     15 | Tubular Bells              | In development |
 |     16 | Dulcimer                   |                |
 
 | Number | Instrument name            | Status         |
@@ -67,8 +67,8 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     44 | Contrabass                 |                |
 |     45 | Tremolo Strings            |                |
 |     46 | Pizzicato Strings          |                |
-|     47 | Harp                       |                |
-|     48 | Timpani                    |                |
+|     47 | Harp                       | In development |
+|     48 | Timpani                    | In development |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
@@ -207,7 +207,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    55 | Splash Cymbal          |                |
 |    56 | Cowbell                | **Done**       |
 |    57 | Crash Cymbal 2         | **Done**       |
-|    58 | Vibra-slap             |                |
+|    58 | Vibra-slap             | In development |
 |    59 | Ride Cymbal 2          | **Done**       |
 |    60 | High Bongo             | **Done**       |
 |    61 | Low Bongo              | **Done**       |
@@ -216,14 +216,14 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    64 | Low Conga              |                |
 |    65 | High Timbale           |                |
 |    66 | Low Timbale            |                |
-|    67 | High Agogo             |                |
-|    68 | Low Agogo              |                |
-|    69 | Cabasa                 |                |
-|    70 | Maracas                |                |
-|    71 | Short Whistle          |                |
-|    72 | Long Whistle           |                |
-|    73 | Short Guiro            |                |
-|    74 | Long Guiro             |                |
+|    67 | High Agogo             | In development |
+|    68 | Low Agogo              | In development |
+|    69 | Cabasa                 | In development |
+|    70 | Maracas                | In development |
+|    71 | Short Whistle          | In development |
+|    72 | Long Whistle           | In development |
+|    73 | Short Guiro            | In development |
+|    74 | Long Guiro             | In development |
 |    75 | Claves                 | **Done**       |
 |    76 | Hi Wood Block          |                |
 |    77 | Low Wood Block         |                |
