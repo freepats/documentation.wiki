@@ -167,7 +167,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    117 | Taiko Drum                 |                |
 |    118 | Melodic Tom                |                |
 |    119 | Synth Drum                 |                |
-|    120 | Reverse Cymbal             |                |
+|    120 | Reverse Cymbal             | In development |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
