@@ -121,7 +121,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     83 | Lead 3 (calliope)          | **Done**       |
 |     84 | Lead 4 (chiff)             | In development |
 |     85 | Lead 5 (charang)           | In development |
-|     86 | Lead 6 (voice)             |                |
+|     86 | Lead 6 (voice)             | In development |
 |     87 | Lead 7 (fifths)            | **Done**       |
 |     88 | Lead 8 (bass + lead)       | **Done**       |
 
@@ -138,10 +138,10 @@ Creating alternatives for instruments already completed are welcome, but missing
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
-|     97 | FX 1 (rain)                |                |
+|     97 | FX 1 (rain)                | In development |
 |     98 | FX 2 (soundtrack)          | **Done**       |
 |     99 | FX 3 (crystal)             | **Done**       |
-|    100 | FX 4 (atmosphere)          |                |
+|    100 | FX 4 (atmosphere)          | In development |
 |    101 | FX 5 (brightness)          |                |
 |    102 | FX 6 (goblins)             | In development |
 |    103 | FX 7 (echoes)              |                |
