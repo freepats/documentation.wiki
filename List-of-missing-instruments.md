@@ -20,7 +20,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |      9 | Celesta                    |                |
 |     10 | Glockenspiel               | In development |
 |     11 | Music Box                  |                |
-|     12 | Vibraphone                 |                |
+|     12 | Vibraphone                 | In development |
 |     13 | Marimba                    | In development |
 |     14 | Xylophone                  | In development |
 |     15 | Tubular Bells              | In development |
@@ -34,7 +34,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     20 | Church Organ               | **Done**       |
 |     21 | Reed Organ                 |                |
 |     22 | Accordion                  |                |
-|     23 | Harmonica                  |                |
+|     23 | Harmonica                  | In development |
 |     24 | Bandoneon                  |                |
 
 | Number | Instrument name            | Status         |
