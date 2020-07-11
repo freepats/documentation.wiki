@@ -218,7 +218,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    66 | Low Timbale            |                |
 |    67 | High Agogo             | **Done**       |
 |    68 | Low Agogo              | **Done**       |
-|    69 | Cabasa                 | In development |
+|    69 | Cabasa                 | **Done**       |
 |    70 | Maracas                | In development |
 |    71 | Short Whistle          | In development |
 |    72 | Long Whistle           | In development |
