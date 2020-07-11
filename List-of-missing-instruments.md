@@ -207,7 +207,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    55 | Splash Cymbal          |                |
 |    56 | Cowbell                | **Done**       |
 |    57 | Crash Cymbal 2         | **Done**       |
-|    58 | Vibra-slap             | In development |
+|    58 | Vibra-slap             | **Done**       |
 |    59 | Ride Cymbal 2          | **Done**       |
 |    60 | High Bongo             | **Done**       |
 |    61 | Low Bongo              | **Done**       |
