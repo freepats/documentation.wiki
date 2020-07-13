@@ -220,10 +220,10 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    68 | Low Agogo              | **Done**       |
 |    69 | Cabasa                 | **Done**       |
 |    70 | Maracas                | In development |
-|    71 | Short Whistle          | In development |
-|    72 | Long Whistle           | In development |
-|    73 | Short Guiro            | In development |
-|    74 | Long Guiro             | In development |
+|    71 | Short Whistle          | **Done**       |
+|    72 | Long Whistle           | **Done**       |
+|    73 | Short Guiro            | **Done**       |
+|    74 | Long Guiro             | **Done**       |
 |    75 | Claves                 | **Done**       |
 |    76 | Hi Wood Block          | In development |
 |    77 | Low Wood Block         | In development |
