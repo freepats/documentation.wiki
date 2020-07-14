@@ -225,8 +225,8 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    73 | Short Guiro            | **Done**       |
 |    74 | Long Guiro             | **Done**       |
 |    75 | Claves                 | **Done**       |
-|    76 | Hi Wood Block          | In development |
-|    77 | Low Wood Block         | In development |
+|    76 | Hi Wood Block          | **Done**       |
+|    77 | Low Wood Block         | **Done**       |
 |    78 | Mute Cuica             |                |
 |    79 | Open Cuica             |                |
 |    80 | Mute Triangle          | In development |
