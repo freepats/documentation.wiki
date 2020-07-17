@@ -96,7 +96,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 | ------:| -------------------------- | -------------- |
 |     65 | Soprano Sax                |                |
 |     66 | Alto Sax                   |                |
-|     67 | Tenor Sax                  | In development |
+|     67 | Tenor Sax                  | **Done**       |
 |     68 | Baritone Sax               |                |
 |     69 | Oboe                       |                |
 |     70 | English Horn               |                |
