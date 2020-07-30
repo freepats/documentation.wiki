@@ -23,7 +23,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     12 | Vibraphone                 | In development |
 |     13 | Marimba                    | In development |
 |     14 | Xylophone                  | **Done**       |
-|     15 | Tubular Bells              | In development |
+|     15 | Tubular Bells              | **Done**       |
 |     16 | Dulcimer                   |                |
 
 | Number | Instrument name            | Status         |
