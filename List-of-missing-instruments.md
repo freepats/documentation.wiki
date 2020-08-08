@@ -211,7 +211,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    59 | Ride Cymbal 2          | **Done**       |
 |    60 | High Bongo             | **Done**       |
 |    61 | Low Bongo              | **Done**       |
-|    62 | Mute High Conga        | In development |
+|    62 | Muted High Conga       | In development |
 |    63 | Open High Conga        | In development |
 |    64 | Low Conga              | In development |
 |    65 | High Timbale           |                |
@@ -229,5 +229,5 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    77 | Low Wood Block         | **Done**       |
 |    78 | Mute Cuica             |                |
 |    79 | Open Cuica             |                |
-|    80 | Mute Triangle          | In development |
-|    81 | Open Triangle          | In development |
+|    80 | Muted Triangle         | **Done**       |
+|    81 | Open Triangle          | **Done**       |
