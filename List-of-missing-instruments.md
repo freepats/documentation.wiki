@@ -211,9 +211,9 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    59 | Ride Cymbal 2          | **Done**       |
 |    60 | High Bongo             | **Done**       |
 |    61 | Low Bongo              | **Done**       |
-|    62 | Muted High Conga       | In development |
-|    63 | Open High Conga        | In development |
-|    64 | Low Conga              | In development |
+|    62 | Muted High Conga       | **Done**       |
+|    63 | High Conga             | **Done**       |
+|    64 | Low Conga              | **Done**       |
 |    65 | High Timbale           |                |
 |    66 | Low Timbale            |                |
 |    67 | High Agogo             | **Done**       |
