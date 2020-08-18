@@ -219,7 +219,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    67 | High Agogo             | **Done**       |
 |    68 | Low Agogo              | **Done**       |
 |    69 | Cabasa                 | **Done**       |
-|    70 | Maracas                | In development |
+|    70 | Maracas                | **Done**       |
 |    71 | Short Whistle          | **Done**       |
 |    72 | Long Whistle           | **Done**       |
 |    73 | Short Guiro            | **Done**       |
@@ -227,7 +227,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    75 | Claves                 | **Done**       |
 |    76 | High Wood Block        | **Done**       |
 |    77 | Low Wood Block         | **Done**       |
-|    78 | Mute Cuica             |                |
+|    78 | Muted Cuica            |                |
 |    79 | Open Cuica             |                |
 |    80 | Muted Triangle         | **Done**       |
 |    81 | Open Triangle          | **Done**       |
