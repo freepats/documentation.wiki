@@ -204,7 +204,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    52 | China Cymbal           | **Done**       |
 |    53 | Ride Bell              | **Done**       |
 |    54 | Tambourine             | **Done**       |
-|    55 | Splash Cymbal          |                |
+|    55 | Splash Cymbal          | **Done**       |
 |    56 | Cowbell                | **Done**       |
 |    57 | Crash Cymbal 2         | **Done**       |
 |    58 | Vibra-slap             | **Done**       |
