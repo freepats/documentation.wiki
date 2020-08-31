@@ -154,7 +154,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |    107 | Shamisen                   |                |
 |    108 | Koto                       |                |
 |    109 | Kalimba                    | **Done**       |
-|    110 | Bag pipe                   |                |
+|    110 | Bag pipe                   | In development |
 |    111 | Fiddle                     |                |
 |    112 | Shanai                     |                |
 
