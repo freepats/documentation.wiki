@@ -25,11 +25,11 @@ Loops are created within the sustain part, the middle and most stable part of th
 
 ## Methods for creation
 
-There are a lot of different methods. One method may give good results for a particular sound and very bad for others. Even within the same instrument, one method may be good for bass notes and other may be better for treble. Some methods require experience in sound editing, and high levels of patience and perseverance.
+There are a lot of different methods. One method may give good results for a particular sound and very bad for others. Even with the same instrument, one method may be good for bass notes and other may be better for treble. Some methods require experience in sound editing, and high levels of patience and perseverance.
 
 We could search for natural loop points, either manually or with the help of [specialized programs](http://loopauditioneer.sourceforge.net/). This method tends to work better on some synthesized sounds, but it is unlikely to return good results with most acoustic instruments, where the sound is continuosly changing.
 
-It's not possible to detail every different method here, because we would need to write a whole book. We are just going to provide a few examples for one of the most popular methods: crossfading samples. It's a method that can work in many scenarios, and it's one of the easiest methods. On the other side, sometimes it can mangle the quality of the samples and requires a lot of trial and error, which can become tedious.
+It's not possible to detail every different method here, because we would need to write a whole book. We are just going to provide a few examples for one of the most popular methods: crossfading samples. It's a method that can work in many scenarios, and it's one of the easiest. On the other side, sometimes it can mangle the quality of the samples and requires a lot of trial and error, which can become tedious.
 
 
 ## Crossfading a sample with itself
@@ -40,4 +40,4 @@ By using this method, we are creating loops "by force". This means that part of 
 
 There are a few inconvenients: crossfading an individual sample with itself may produce audio **phase cancellation** and other problems that could affect the quality. We should try to avoid those artifacts whenever possible, though a certain degradation is unavoidable, specially on sounds with rich harmonic content.
 
-TO DO: This sections needs to be continued
+TO DO: This section needs to be continued
