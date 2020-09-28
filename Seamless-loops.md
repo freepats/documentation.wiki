@@ -29,7 +29,7 @@ There are a lot of different methods. One method may give good results for a par
 
 We could search for natural loop points, either manually or with the help of [specialized programs](http://loopauditioneer.sourceforge.net/). This method tends to work better on some synthesized sounds, but it is unlikely to return good results with most acoustic instruments, where the sound is continuosly changing.
 
-It's not possible to detail every different method here, because we would need to write a whole book. We are just going to provide a few examples for one of the most popular methods: crossfading samples. It's a method that can work in many scenarios, and it's one of the easiest. On the other side, sometimes it can mangle the quality of the samples and requires a lot of trial and error, which can become tedious.
+It's not possible to detail everything here, because we would need to write a whole book. We are just going to provide a few examples for one of the most popular methods: crossfading samples. It can work in many scenarios, and it's one of the easiest methods. On the other side, sometimes it can mangle the quality of the samples and requires a lot of trial and error, which can become tedious.
 
 
 ## Crossfading a sample with itself
