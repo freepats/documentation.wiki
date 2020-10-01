@@ -1,3 +1,13 @@
+## 2020.10.01
+
+![](Images/FreePatsWebMobile.png)
+
+We recently updated the style sheets of FreePats' web site to better support mobile and touch screen devices.
+
+A significant part of users browse the web with mobile devices, as our stats shows. Times have changed, and our old template was not easy to use on those devices with constrained horizontal space.
+
+While it continues to be the same simple web site as before, it now reflows its elements when needed. This new template uses modern features of style sheets, please report bugs if you find something broken.
+
 ## 2020.07.18
 
 We have recently published more instruments into FreePats' archive: [tenor saxophone](http://freepats.zenvoid.org/Reed/saxophone.html), [concert harp](http://freepats.zenvoid.org/OrchestralStrings/harp.html) and [xylophone](http://freepats.zenvoid.org/ChromaticPercussion/xylophone.html). They are made from samples of the Versillian Community Sample Library (VCSL), a CC0 sample collection created by Versilian Studios LLC. Unlike other sample libraries that claim to be free, these are truly original and published under permissive terms, without hidden gotchas, so we can safely use them. There is still room for improvement into the recently published sound banks, but they are already very usable. Updates and enhancements will follow, and we'll continue to include VCSL content into FreePats.
