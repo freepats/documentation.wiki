@@ -1,8 +1,8 @@
 ## 2020.10.01
 
-![](Images/FreePatsWebMobile.png)
-
 We recently updated the style sheets of FreePats' web site to better support mobile and touch screen devices.
+
+![](Images/FreePatsWebMobile.png)
 
 A significant part of users browse the web with mobile devices, as our stats shows. Times have changed, and our old template was not easy to use on those devices with constrained horizontal space.
 
