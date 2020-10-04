@@ -40,4 +40,22 @@ By using this method, we are creating loops "by force". This means that part of 
 
 There are a few inconvenients: crossfading an individual sample with itself may produce audio **phase cancellation** and other problems that could affect the quality. We should try to avoid those artifacts whenever possible, though a certain degradation is unavoidable, specially on sounds with rich harmonic content.
 
+Note that the term "sample" can be confusing, because it may refer to two different things: in the context of sound banks, we usually use the term "sample" to mean an individual note recorded from a musical instruments. In the context of audio editors, the term "sample" refers to each individual digitized value of the waveform, usually represented as a dot or vertical line when zooming in. To avoid confusion, I'll use the term "waveform" to refer to the whole audio sample (one note of the instrument) along next sections.
+
+### Begin by cutting the start of the waveform
+
+![](Images/trim-sample-start.png)
+
+It's not strictly required to cut the waveform first, but if you plan to do it, it's better to do it now. If done at a later time, remember to substract the number of removed samples from loop values.
+
+### Duplicate and displace the waveform
+
+Create a copy of the waveform into a new audio track. These examples are made with [Audacity](https://www.audacityteam.org/), you can use any other multi-track audio editor that you are comfortable with.
+
+Displace the second audio track to the right until the desired end of loop in the first track is close to the start of loop in the second. Check the following image for reference.
+
+![](Images/crossfading1.png)
+
+Take note of the start and end loop points, we'll need them later. They should be expressed in samples, not seconds, because we need them to point out exact positions within the waveform.
+
 TO DO: This section needs to be continued
