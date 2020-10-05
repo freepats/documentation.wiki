@@ -58,4 +58,6 @@ Displace the second audio track to the right until the desired end of loop in th
 
 Take note of the start and end loop points, we'll need them later. They should be expressed in samples, not seconds, because we need them to point out exact positions within the waveform.
 
+![](Images/selection-samples.png)
+
 TO DO: This section needs to be continued
