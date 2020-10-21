@@ -52,7 +52,7 @@ It's not strictly required to cut the waveform first, but if you plan to do it, 
 
 Create a copy of the waveform into a new audio track. These examples are made with [Audacity](https://www.audacityteam.org/), you can use any other multi-track audio editor that you are comfortable with.
 
-Displace the second audio track to the right until the desired end of loop in the first track is close to the start of loop in the second. Check the following image for reference.
+Displace the second audio track to the right until the desired end of loop in the first track is close to the start of loop in the second. Select the crossfade region, it will become the transition area, blended between the two tracks. Check the following image for reference.
 
 ![](Images/crossfading1.png)
 
@@ -60,4 +60,49 @@ Take note of the start and end loop points, we'll need them later. They should b
 
 ![](Images/selection-samples.png)
 
-TO DO: This section needs to be continued
+### How big the crossfade region should be?
+
+It depends on the instrument and the pitch of the note beign edited. The crossfade area can introduce ugly artifacts in the sound, so it's preferred to keep it as small as possible. But if the crossfade area is too small, the transition between the end and start of the loop will become abrupt, and a larger crossfade will be preferred instead.
+
+If you don't know where to start, try with a small region around 150ms first. Many tries may be needed. When experience is gained, by editing thousand of instruments, some intuition will be gained as well that will help you choose good values with less tries. There is many information that can be inferred by carefully listening to the sound, and also analyzing it's waveform and harmonic distribution in the editor may help. The intuition is never perfect, though. A few tries can be expected, as the crossfading method is quite unstable on it's results.
+
+### Crossfade tracks
+
+Delete the tail of the first track (everything after the selected portion) and delete or silence the heading of the second track (everything before the selection). You can crossfade both tracks now; on Audacity the option is called "Crossfade Tracks" in the Effect menu.
+
+![](Images/crossfading2.png)
+
+In the crossfade dialog, use these options:
+
+* Fade type: Constant Gain
+
+* Fade direction: Alternating Out / In
+
+### Delete the remaining waveform
+
+Afer the crossfade is done, you should cut and delete the remaining of the waveform. When loop's end point is reached, the sound will go back to the start point and continue from there. The remaining waveform won't be played and it shouldn't be needed, **except for a few extra samples** past the end.
+
+![](Images/cut-after-loop-end.png)
+
+You may be wondering why are those extra samples needed: the SF2 specification requires at least 8 samples after loop's end, for compatibility with legacy hardware. They are not required by other formats, but please keep them, the space used by those extra samples is negligible and the instrument will be compatible the SF2 format which continues to be very popular nowadays.
+
+### Merge and testing
+
+Merge both tracks into one. On Audacity, the operation is called "Mix and Render" (Tracks menu, Mix submenu).
+
+To test the loop, use the loop's start and end numbers that you wrote earlier, and select exactly that region. An offset of just one sample will very likely introduce a "click" or other artifacts into the sound. On Audacity, the operation is called "Loop Play" (Transport menu, Playing submenu), or you can use the shortcut Shift + Space.
+
+Listen carefully to the loop, paying special attention to the crossfaded part and the transition at the end. It should be as smooth as possible, with no abrupt changes or noticeable variation of the sound.
+
+It's usually very rare to get a good result on the first try, most likely you'll notice that something is not good during the crossfade zone or transition. Depending on the instrument, it can be easy or very hard close to impossible to get a clean crossfade. But, why are those artifacts happening? Can we do something to avoid them? We'll try to provide a few hints in the next sections.
+
+Repetitions shouldn't be much noticeable either. Our ears are very sensitive to detecting repetitive patterns, if you can easily notice a pattern, it will be noticed by the users of the sound bank as well, and appear into the music made with it. Creating longer loops is the easier way to avoid the issue, repetitions become much harder to notice when the loop is longer than 5 seconds. Depending on the instrument, up to 10 seconds may be needed. If the size of the sound bank is not a concern, you can go with long loops from the beggining and avoid spending a lot of time finding the optimal loop length.
+
+### Phase cancellation and chorus effect
+
+TO DO: Continue writing this article from here.
+
+### Other problems that may arise
+
+### Note release sounds
+
