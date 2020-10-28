@@ -5,7 +5,7 @@ This document tries to answer a few tipical questions of loop creation. Since it
 
 ## When are loops needed
 
-Some instruments produce sounds with limited duration. It's the case of the piano, acoustic guitar, drums, xylophone, and most percussive instruments. Those instruments can be recorded at full length, ultil they become inaudible due to the natural decay of their notes, and loops won't be needed.
+Some instruments produce sounds with limited duration. It's the case of the piano, acoustic guitar, drums, xylophone, and most percussive instruments. Those instruments can be recorded at full length, until they become inaudible due to the natural decay of their notes, and loops won't be needed.
 
 Sometimes an instrument may have a long decay, such as piano bass notes. Loops can be created to make a smaller version of the full sound bank; they are not needed but sometimes can be useful.
 
