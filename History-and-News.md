@@ -1,6 +1,6 @@
 ## 2020.11.02
 
-A [timpani sound bank](https://freepats.zenvoid.org/Percussion/orchestral-percussion.html) is now available into the orchestral percussion section, made from CC0 samples by Versillian Studios. It will be used soon to fulfill the General MIDI instrument #48. This initial version contain multiple round-robin samples and one velocity layer (more are planned on a later update), and responds to the note range C2 to D4.
+A [timpani sound bank](https://freepats.zenvoid.org/Percussion/orchestral-percussion.html) is now available into the orchestral percussion section, made from CC0 samples by Versillian Studios. It will be used soon to fulfill the General MIDI instrument #48. Contains multiple round-robin samples, one velocity layer (more are planned on a later update), and responds to the note range C2 to D4.
 
 The sound bank took more time than expected due to tuning. Timpani are used on orchestral music as a chromatic percussion instrument, using a set of different sizes and by modifying the pitch of each drum individually (usually via a pedal mechanism). The pitch of the original samples wasn't known, and attempts to automatically identify them by software didn't work in this case. They had to be manually tuned one by one and it may still have mistakes, please send your improvements if you find out of tune notes.
 
