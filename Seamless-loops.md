@@ -14,11 +14,11 @@ There are instruments which their sound don't decay among time, such as a pipe o
 
 ## Loop creation
 
-Let's look at the visual representation of a sample, as it's commonly displayed by audio editing programs.
+Let's look at the visual representation of a sound, as it's commonly displayed by audio editing programs.
 
 ![](Images/attack-sustain-release.png)
 
-The attack part may have a percussive or accented sound, and is usually fast ascending in amplitude. Depending on the instrument, it may be folowed by a decay (descending amplitude). When the sound becomes stable, the sustain part starts. The release part happens at the note off, and it's much influenced by room's reverberation.
+The attack part may have a percussive or accented sound, and is usually fast ascending in amplitude. Depending on the instrument, it may be folowed by a decay (descending amplitude). When the sound becomes more stable, the sustain part starts. The release part happens at the note off, and it's much influenced by room's reverberation.
 
 Loops are created within the sustain part, the middle and most stable part of the sample.
 
@@ -40,7 +40,7 @@ By using this method, we are creating loops "by force". This means that part of 
 
 There are a few inconvenients: crossfading an individual sample with itself may produce audio **phase cancellation** and other problems that could affect the quality. We should try to avoid those artifacts whenever possible, though a certain degradation is unavoidable, specially on sounds with rich harmonic content.
 
-Note that the term "sample" can be confusing, because it may refer to two different things: in the context of sound banks, we usually use the term "sample" to mean an individual note recorded from a musical instruments. In the context of audio editors, the term "sample" refers to each individual digitized value of the waveform, usually represented as a dot or vertical line when zooming in. To avoid confusion, I'll use the term "waveform" to refer to the whole audio sample (one note of the instrument) along next sections.
+Note that the term "sample" can be confusing, because it may refer to two different things: in the context of sound banks, we usually use the term "sample" to mean an individual note recorded from a musical instruments. In the context of audio editors, the term "sample" refers to each individual digitized value of the waveform, usually represented as a dot or vertical line when zooming in. To avoid confusion, I'll use the term "waveform" to refer to the whole audio piece being loaded into the editor (one note of the instrument) along next sections.
 
 ### Begin by cutting the start of the waveform
 
@@ -94,11 +94,35 @@ To test the loop, use the loop's start and end numbers that you wrote earlier, a
 
 Listen carefully to the loop, paying special attention to the crossfaded part and the transition at the end. It should be as smooth as possible, with no abrupt changes or noticeable variation of the sound.
 
-It's usually very rare to get a good result on the first try, most likely you'll notice that something is not good during the crossfade zone or transition. Depending on the instrument, it can be easy or very hard close to impossible to get a clean crossfade. But, why are those artifacts happening? Can we do something to avoid them? We'll try to provide a few hints in the next sections.
+It's usually very rare to get a good result on the first try, most likely you'll notice that something is not good during the crossfade zone or transition. Depending on the instrument, it can be easy or very hard near to impossible to get a clean crossfade. But, why are those artifacts happening? Can we do something to avoid them? We'll try to provide a few hints in the next sections.
 
 Repetitions shouldn't be much noticeable either. Our ears are very sensitive to detecting repetitive patterns, if you can easily notice a pattern, it will be noticed by the users of the sound bank as well, and appear into the music made with it. Creating longer loops is the easier way to avoid the issue, repetitions become much harder to notice when the loop is longer than 5 seconds. Depending on the instrument, up to 10 seconds may be needed. If the size of the sound bank is not a concern, you can go with long loops from the beggining and avoid spending a lot of time finding the optimal loop length.
 
-### Phase cancellation and chorus effect
+### Phase cancellation
+
+If you have worked with audio before, it's quite possible that you've encountered phase cancellation issues already. Otherwise, please search for this subject to get a more in-depth description. It frecuently happens when more than one microphone is recording the same audio signal, and that's what makes recording a single instrument in stereo very delicate. It will also happen when mixing the same sound twice, and we are doing that for loops.
+
+It's not possible to completely avoid phase issues during the crossfade region. To be more precise, some harmonics or overtones may be in phase and others out of phase **at the same time**. We should aim to make phase issues as less noticeable as possible, and specially trying to preserve undamaged the main frequency of the note beign played.
+
+![](Images/phase-alignment.png)
+
+To put it simple, by aligning the main waveform visually in both tracks, before doing the crossfade, we are reducing the risk of phase cancellation of its main frequencies. The main frequencies of a sound usually define its main shape, as they contain more energy than the others. Just don't take it as a proven rule, because it's a simplification: the waveform displayed by the editor is actually the sum of many other waves of different frequencies and phases, and results can be sometimes counterintuitive.
+
+The waveform is not always constant. The larger the crossfade zone, the most likely that part of it becomes misaligned (and aligned in another part).
+
+One important thing to be outlined: the visual representation of sounds can be misleading. The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
+
+In short, a loop transition may seem smooth and pleasing to our eyes when viewed in the editor, but that doesn't mean that it'll be equally pleasant to our ears. Please use your ears for judgement; how good a sound does look visually doesn't really matter.
+
+If the result is not as smooth as you'd like to be, try again with a different region, different parameters, or different alignment. Optionally leave the previous one open, because it can be useful to compare results or going back in case the newer sounds worse.
+
+### Chorus effect
+
+When two or more voices play the same note at the same time, they are perceived as a chorus of voices because they are **slightly different**. Unless the voices are synthesized by a computer algorithm, it's impossible to make their waveform perfectly syncronized, and those small differences are responsible of our perception of a set of voices instead of one louder voice.
+
+When crossfading a sound with itself, we are mixing two different sections of the waveform, and two instances of the same sound will be playing together during the crossfade region. Supposing that we managed to avoid or minimize phase cancellation artifacts, we'll probably suffer a chorus effect.
+
+Depending on the instrument, it may not be much noticeable. Once again, we should carefully listen to the result.
 
 TO DO: Continue writing this article from here.
 
