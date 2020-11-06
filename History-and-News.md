@@ -1,3 +1,9 @@
+## 2020.11.02
+
+A [timpani sound bank](https://freepats.zenvoid.org/Percussion/orchestral-percussion.html) is now available into the orchestral percussion section, made from CC0 samples by Versillian Studios. It will be used soon to fulfill the General MIDI instrument #48. Contains multiple round-robin samples, one velocity layer (more are planned on a later update), and responds to the note range C2 to D4.
+
+The sound bank took more time than expected due to tuning. Timpani are used on orchestral music as a chromatic percussion instrument, using a set of different sizes and by modifying the pitch of each drum individually (usually via a pedal mechanism). The pitch of the original samples wasn't known, and attempts to automatically identify them by software didn't work in this case. They had to be manually tuned one by one and it may still have mistakes, please send your improvements if you find out of tune notes.
+
 ## 2020.10.01
 
 We recently updated the style sheets of FreePats' web site to better support mobile and touch screen devices.
@@ -10,7 +16,7 @@ While it continues to be the same simple web site as before, it now reflows its 
 
 ## 2020.07.18
 
-We have recently published more instruments into FreePats' archive: [tenor saxophone](http://freepats.zenvoid.org/Reed/saxophone.html), [concert harp](http://freepats.zenvoid.org/OrchestralStrings/harp.html) and [xylophone](http://freepats.zenvoid.org/ChromaticPercussion/xylophone.html). They are made from samples of the Versillian Community Sample Library (VCSL), a CC0 sample collection created by Versilian Studios LLC. Unlike other sample libraries that claim to be free, these are truly original and published under permissive terms, without hidden gotchas, so we can safely use them. There is still room for improvement into the recently published sound banks, but they are already very usable. Updates and enhancements will follow, and we'll continue to include VCSL content into FreePats.
+We have published more instruments into FreePats' archive: [tenor saxophone](http://freepats.zenvoid.org/Reed/saxophone.html), [concert harp](http://freepats.zenvoid.org/OrchestralStrings/harp.html) and [xylophone](http://freepats.zenvoid.org/ChromaticPercussion/xylophone.html). They are made from samples of the Versillian Community Sample Library (VCSL), a CC0 sample collection created by Versilian Studios LLC. Unlike other sample libraries that claim to be free, these are truly original and published under permissive terms, without hidden gotchas, so we can safely use them. There is still room for improvement into the recently published sound banks, but they are already very usable. Updates and enhancements will follow, and we'll continue to include VCSL content into FreePats.
 
 Besides that, Sam Gossner, founder of Versilian Studios, has been very kind repying to my emails and confirmed that an update is in the works which will include many woodwind instruments. This is good news, as we can focus on improving guitar and ethnic sections in parallel, avoiding duplication of efforts. Hopefully, our General MIDI coverage will boost in the following months.
 

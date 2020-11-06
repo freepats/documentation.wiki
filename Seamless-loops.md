@@ -5,7 +5,7 @@ This document tries to answer a few tipical questions of loop creation. Since it
 
 ## When are loops needed
 
-Some instruments produce sounds with limited duration. It's the case of the piano, acoustic guitar, drums, xylophone, and most percussive instruments. Those instruments can be recorded at full length, ultil they become inaudible due to the natural decay of their notes, and loops won't be needed.
+Some instruments produce sounds with limited duration. It's the case of the piano, acoustic guitar, drums, xylophone, and most percussive instruments. Those instruments can be recorded at full length, until they become inaudible due to the natural decay of their notes, and loops won't be needed.
 
 Sometimes an instrument may have a long decay, such as piano bass notes. Loops can be created to make a smaller version of the full sound bank; they are not needed but sometimes can be useful.
 
@@ -25,7 +25,7 @@ Loops are created within the sustain part, the middle and most stable part of th
 
 ## Methods for creation
 
-There are a lot of different methods. One method may give good results for a particular sound and very bad for others. Even with the same instrument, one method may be good for bass notes and other may be better for treble. Some methods require experience in sound editing, and high levels of patience and perseverance.
+There are several different methods. One method may give good results for a particular sound and very bad for others. Even with the same instrument, one method may be good for bass notes and other may be better for treble. Some methods require experience in sound editing, and high levels of patience and perseverance.
 
 We could search for natural loop points, either manually or with the help of [specialized programs](http://loopauditioneer.sourceforge.net/). This method tends to work better on some synthesized sounds, but it is unlikely to return good results with most acoustic instruments, where the sound is continuosly changing.
 
@@ -94,7 +94,7 @@ To test the loop, use the loop's start and end numbers that you wrote earlier, a
 
 Listen carefully to the loop, paying special attention to the crossfaded part and the transition at the end. It should be as smooth as possible, with no abrupt changes or noticeable variation of the sound.
 
-It's usually very rare to get a good result on the first try, most likely you'll notice that something is not good during the crossfade zone or transition. Depending on the instrument, it can be easy or very hard near to impossible to get a clean crossfade. But, why are those artifacts happening? Can we do something to avoid them? We'll try to provide a few hints in the next sections.
+It's usually very rare to get a good result on the first try, most likely you'll notice that something is not good during the crossfade zone or transition. Depending on the instrument, it can be easy, very hard, or near to impossible to get a clean crossfade. But, why are those artifacts happening? Can we do something to avoid them? We'll try to provide a few hints in the next sections.
 
 Repetitions shouldn't be much noticeable either. Our ears are very sensitive to detecting repetitive patterns, if you can easily notice a pattern, it will be noticed by the users of the sound bank as well, and appear into the music made with it. Creating longer loops is the easier way to avoid the issue, repetitions become much harder to notice when the loop is longer than 5 seconds. Depending on the instrument, up to 10 seconds may be needed. If the size of the sound bank is not a concern, you can go with long loops from the beggining and avoid spending a lot of time finding the optimal loop length.
 
