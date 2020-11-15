@@ -1,3 +1,21 @@
+## 2020.11.15
+
+I've been working with Gilles Sadowski, the owner of the instrument and creator of the samples, to make a sound bank of a bagpipe. We would like to publish a preview version soon.
+
+Editing and preparing samples is a time consuming process, and there is one task in particular that is responsible of many sound banks stalled in our waiting queue: creating good seamless loops. They are required for the bagpipe, and in general for any instrument that have no decay (natural decreasing of volume until the note becomes silent, like a piano).
+
+We were wondering if there is something that could be done to speed up things.
+
+More hands working would be nice. There is a (currently incomplete) [document with basic instructions for creating loops](https://github.com/freepats/documentation/wiki/Seamless-loops), on a page of the FreePats' wiki. Those instructions are intended for people who want to help with editing but don't know where to start.
+
+A faster method of creating seamless loops would be even better. We are researching several programs and algorithms, though it's not as easy as it may seem on first sight. Until something better is found, manual methods continue to be the only option to make good loops.
+
+A third option would be to publish some sound banks without loops, and update them when possible.
+
+Or maybe we should automatically make simple crossfaded loops, they won't be as smooth as the carefuly programmed ones, but probably better than no loop at all.
+
+Feel free to comment and suggest your ideas.
+
 ## 2020.11.02
 
 A [timpani sound bank](https://freepats.zenvoid.org/Percussion/orchestral-percussion.html) is now available into the orchestral percussion section, made from CC0 samples by Versillian Studios. It will be used soon to fulfill the General MIDI instrument #48. Contains multiple round-robin samples, one velocity layer (more are planned on a later update), and responds to the note range C2 to D4.
