@@ -102,7 +102,7 @@ Repetitions shouldn't be much noticeable either. Our ears are very sensitive to 
 
 If you have worked with audio before, it's quite possible that you've encountered phase cancellation issues already. Otherwise, please search for this subject to get a more in-depth description. It frecuently happens when more than one microphone is recording the same audio signal, and that's what makes recording a single instrument in stereo very delicate. It will also happen when mixing the same sound twice, and we are doing that for loops.
 
-It's not possible to completely avoid phase issues during the crossfade region. To be more precise, some harmonics or overtones may be in phase and others out of phase **at the same time**. We should aim to make phase issues as less noticeable as possible, and specially trying to preserve undamaged the main frequency of the note beign played.
+It's not possible to completely avoid phase issues during the crossfade region, some harmonics or overtones may be in phase and others out of phase **at the same time**. We should aim to make phase issues as less noticeable as possible, and specially trying to preserve undamaged the main frequency of the note beign played.
 
 ![](Images/phase-alignment.png)
 
