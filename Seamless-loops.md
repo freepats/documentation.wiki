@@ -108,13 +108,11 @@ It's not possible to completely avoid phase issues during the crossfade region, 
 
 To put it simple, by aligning the main waveform visually in both tracks, before doing the crossfade, we are reducing the risk of phase cancellation of its main frequencies. The main frequencies of a sound usually define its main shape, as they contain more energy than the others. Just don't take it as a proven rule, because it's a simplification: the waveform displayed by the editor is actually the sum of many other waves of different frequencies and phases, and results can be sometimes counterintuitive.
 
-The waveform is not always constant. The larger the crossfade zone, the most likely that part of it becomes misaligned (and aligned in another part).
+One important thing to be outlined: **the visual representation of sounds can be misleading**. The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
 
-One important thing to be outlined: the visual representation of sounds can be misleading. The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
+In short, a loop transition may seem smooth and pleasing to our eyes when viewed in the editor, but that doesn't mean that it'll be equally pleasant to our ears. Please use your ears for judgement; how good a sound does look doesn't really matter.
 
-In short, a loop transition may seem smooth and pleasing to our eyes when viewed in the editor, but that doesn't mean that it'll be equally pleasant to our ears. Please use your ears for judgement; how good a sound does look visually doesn't really matter.
-
-If the result is not as smooth as you'd like to be, try again with a different region, different parameters, or different alignment. Optionally save the sound before starting a new one, because it can be useful to compare results or going back in case the newer is worse.
+If the result is not as smooth as you'd like to be, try again with a different region, different parameters, or different alignment. A waveform is not always constant, the larger the crossfade zone, the most likely that part of it becomes misaligned. Optionally save the sound before starting a new one, because it can be useful to compare results or going back in case the newer is worse.
 
 ### Chorus effect
 
