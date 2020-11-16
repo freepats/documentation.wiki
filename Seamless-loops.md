@@ -114,13 +114,13 @@ One important thing to be outlined: the visual representation of sounds can be m
 
 In short, a loop transition may seem smooth and pleasing to our eyes when viewed in the editor, but that doesn't mean that it'll be equally pleasant to our ears. Please use your ears for judgement; how good a sound does look visually doesn't really matter.
 
-If the result is not as smooth as you'd like to be, try again with a different region, different parameters, or different alignment. Optionally leave the previous one open, because it can be useful to compare results or going back in case the newer sounds worse.
+If the result is not as smooth as you'd like to be, try again with a different region, different parameters, or different alignment. Optionally save the sound before starting a new one, because it can be useful to compare results or going back in case the newer is worse.
 
 ### Chorus effect
 
-When two or more voices play the same note at the same time, they are perceived as a chorus of voices because they are **slightly different**. Unless the voices are synthesized by a computer algorithm, it's impossible to make their waveform perfectly syncronized, and those small differences are responsible of our perception of a set of voices instead of one louder voice.
+When two or more voices play the same note at the same time, they are perceived as a chorus because they are **slightly different**. Unless the voices are synthesized by a computer algorithm, it's impossible to make their waveform perfectly syncronized, and those small differences are responsible of our perception of a set of voices instead of one louder voice.
 
-When crossfading a sound with itself, we are mixing two different sections of the waveform, and two instances of the same sound will be playing together during the crossfade region. Supposing that we managed to avoid or minimize phase cancellation artifacts, we'll probably suffer a chorus effect.
+When crossfading a sound with itself we are mixing two different sections of the waveform, and two instances of the same sound will be playing together during the crossfade region. Supposing that we managed to avoid or minimize phase cancellation artifacts, we'll probably suffer a chorus effect.
 
 Depending on the instrument, it may not be much noticeable. Once again, we should carefully listen to the result.
 
