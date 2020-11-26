@@ -68,7 +68,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     45 | Tremolo Strings            |                |
 |     46 | Pizzicato Strings          |                |
 |     47 | Orchestral Harp            | **Done**       |
-|     48 | Timpani                    | In development |
+|     48 | Timpani                    | **Done**       |
 
 | Number | Instrument name            | Status         |
 | ------:| -------------------------- | -------------- |
