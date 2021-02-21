@@ -77,6 +77,8 @@ Create and listen to mod and xm files.
 ## Mixx
 Integrates the tools DJs need to perform creative live mixes with digital music files.
 
+[Link to Mixx web page](https://mixxx.org/)
+
 ## PaulStretch
 Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
 
