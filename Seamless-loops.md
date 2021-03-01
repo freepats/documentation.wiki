@@ -64,7 +64,7 @@ Take note of the start and end loop points, we'll need them later. They should b
 
 It depends on the instrument and the pitch of the note beign edited. The crossfade area can introduce ugly artifacts in the sound, so it's preferred to keep it as small as possible. But if the crossfade area is too small, the transition between the end and start of the loop will become abrupt, and a larger crossfade will be preferred instead.
 
-If you don't know where to start, try with a small region around 150ms first. Many tries may be needed. When experience is gained, by editing thousand of instruments, some intuition will be gained as well that will help you choose good values with less tries. There is many information that can be inferred by carefully listening to the sound, and also analyzing it's waveform and harmonic distribution in the editor may help. The intuition is never perfect, though. A few tries can be expected, as the crossfading method is quite unstable on it's results.
+If you don't know where to start, try with a region around 150ms first. Many tries may be needed. When experience is gained, by editing thousand of instruments, some intuition will be gained as well that will help you choose good values with less tries. There is many information that can be inferred by carefully listening to the sound, and also analyzing it's waveform and harmonic distribution in the editor may help. The intuition is never perfect, though. A few tries can be expected, as the crossfading method is quite unstable on it's results.
 
 ### Crossfade tracks
 
@@ -96,7 +96,7 @@ Listen carefully to the loop, paying special attention to the crossfaded part an
 
 It's usually very rare to get a good result on the first try, most likely you'll notice that something is not good during the crossfade zone or transition. Depending on the instrument, it can be easy, very hard, or near to impossible to get a clean crossfade. But, why are those artifacts happening? Can we do something to avoid them? We'll try to provide a few hints in the next sections.
 
-Repetitions shouldn't be much noticeable either. Our ears are very sensitive to detecting repetitive patterns, if you can easily notice a pattern, it will be noticed by the users of the sound bank as well, and appear into the music made with it. Creating longer loops is the easier way to avoid the issue, repetitions become much harder to notice when the loop is longer than 5 seconds. Depending on the instrument, up to 10 seconds may be needed. If the size of the sound bank is not a concern, you can go with long loops from the beggining and avoid spending a lot of time finding the optimal loop length.
+Repetitions shouldn't be much noticeable either. Our ears are very sensitive to detecting repetitive patterns, if you can easily notice a pattern, it will be noticed by the users of the sound bank as well, and appear into the music made with it. Creating longer loops is the easier way to avoid the issue, repetitions become much harder to notice when the loop is longer than 5 seconds. Depending on the instrument, up to 10 seconds may be needed. If the size of the sound bank is not a concern, you can go with long loops since the first try and avoid spending a lot of time finding the optimal loop length.
 
 ### Phase cancellation
 
@@ -108,7 +108,7 @@ It's not possible to completely avoid phase issues during the crossfade region, 
 
 To put it simple, by aligning the main waveform visually in both tracks, before doing the crossfade, we are reducing the risk of phase cancellation of its main frequencies. The main frequencies of a sound usually define its main shape, as they contain more energy than the others. Just don't take it as a proven rule, because it's a simplification: the waveform displayed by the editor is actually the sum of many other waves of different frequencies and phases, and results can be sometimes counterintuitive.
 
-One important thing to be outlined: **the visual representation of sounds can be misleading**. The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
+**The visual representation of sounds can be misleading**. The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
 
 In short, a loop transition may seem smooth and pleasing to our eyes when viewed in the editor, but that doesn't mean that it'll be equally pleasant to our ears. Please use your ears for judgement; how good a sound does look doesn't really matter.
 
@@ -118,9 +118,7 @@ If the result is not as smooth as you'd like to be, try again with a different r
 
 When two or more voices play the same note at the same time, they are perceived as a chorus because they are **slightly different**. Unless the voices are synthesized by a computer algorithm, it's impossible to make their waveform perfectly syncronized, and those small differences are responsible of our perception of a set of voices instead of one louder voice.
 
-When crossfading a sound with itself we are mixing two different sections of the waveform, and two instances of the same sound will be playing together during the crossfade region. Supposing that we managed to avoid or minimize phase cancellation artifacts, we'll probably suffer a chorus effect.
-
-Depending on the instrument, it may not be much noticeable. Once again, we should carefully listen to the result.
+When crossfading a sound with itself we are mixing two different sections of the waveform, and two instances of the same sound will be playing together during the crossfade region. Depending on the instrument and the length of the crossfade, it may not be noticeable. Once again, carefully listen to the result.
 
 TO DO: Continue writing this article from here.
 
