@@ -84,7 +84,7 @@ Afer the crossfade is done, you should cut and delete the remaining of the wavef
 
 ![](Images/cut-after-loop-end.png)
 
-You may be wondering why are those extra samples needed: the SF2 specification requires at least 8 samples after loop's end, for compatibility with legacy hardware. They are not required by other formats, but please keep them, the space used by those extra samples is negligible and the instrument will be compatible the SF2 format which continues to be very popular nowadays.
+You may be wondering why are those extra samples needed: the SF2 specification requires at least 8 samples after loop's end, for compatibility with legacy hardware. They are not required by other formats, but please keep them, the space used by those extra samples is negligible and the instrument will be compatible with the SF2 format which continues to be very popular nowadays.
 
 ### Merge and testing
 
