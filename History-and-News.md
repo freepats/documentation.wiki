@@ -1,3 +1,9 @@
+## 2021.03.04
+
+Here it is the first version of the [bagpipe sound library](http://freepats.zenvoid.org/Ethnic/bagpipe.html) for your music compositions. I'd like to thank to Gilles Sadowski for sampling the instrument so carefully, with many iterations, reporting issues, and helping with the finetuning. Bagpipes have a few particularities that made very challenging to capture its sound inside a digital sound bank, it was a long but very interesting process.
+
+It's going to be integrated into the General MIDI sound bank, and a larger version with randomized samples and higher quality is in the works.
+
 ## 2020.11.15
 
 I've been working with Gilles Sadowski, the owner of the instrument and creator of the samples, to make a sound bank of a bagpipe. We would like to publish a preview version soon.
