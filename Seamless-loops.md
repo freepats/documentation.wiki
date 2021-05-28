@@ -108,7 +108,7 @@ It's not possible to completely avoid phase issues during the crossfade region, 
 
 To put it simple, by aligning the main waveform visually in both tracks, before doing the crossfade, we are reducing the risk of phase cancellation of its main frequencies. The main frequencies of a sound usually define its main shape, as they contain more energy than the others. Just don't take it as a proven rule, because it's a simplification: the waveform displayed by the editor is actually the sum of many other waves of different frequencies and phases, and results can be sometimes counterintuitive.
 
-**The visual representation of sounds can be misleading**. The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
+The waveform resulting from joining discrete sample points with lines it's very common on editors because it's light and fast (in computing requirements) and a convenient way to display data on a computer screen, but it should not be interpreted literally. There is much more data that can't be inferred by simply looking at the shape of the compound waveform. A spectrum analyzer would decompose a waveform into a series of pure frequencies and their energy, which is a better picture of the content that will reach to our ears, but it neither will help with phase alignment.
 
 In short, a loop transition may seem smooth and pleasing to our eyes when viewed in the editor, but that doesn't mean that it'll be equally pleasant to our ears. Please use your ears for judgement; how good a sound does look doesn't really matter.
 
@@ -118,7 +118,7 @@ If the result is not as smooth as you'd like to be, try again with a different r
 
 When two or more voices play the same note at the same time, they are perceived as a chorus because they are **slightly different**. Unless the voices are synthesized by a computer algorithm, it's impossible to make their waveform perfectly syncronized, and those small differences are responsible of our perception of a set of voices instead of one louder voice.
 
-When crossfading a sound with itself we are mixing two different sections of the waveform, and two instances of the same sound will be playing together during the crossfade region. Depending on the instrument and the length of the crossfade, it may not be noticeable. Once again, carefully listen to the result.
+When crossfading a sound with itself, two instances of the same sound will be playing together during the crossfade region. Depending on the instrument and the length of the crossfade, it may not be noticeable. Once again, carefully listen to the result.
 
 TO DO: Continue writing this article from here.
 
