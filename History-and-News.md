@@ -1,3 +1,14 @@
+## 2021.08.14
+
+![](Images/EGuitarFSBS.jpg)
+
+I'd like to announce that an effort to improve the entire guitar section of FreePats is in progress, updating the older samples and finally completing the missing entries. There is a [preview of the new electric guitar already available for download](https://freepats.zenvoid.org/Testing/electric-guitar.html). The final version is going to have each individual semitone sampled multiple times, neck, bridge and middle pickups, finger and pick variations, and maybe note-off samples. Since it's becoming a large sound library, smaller versions are planned as well.
+
+Acoustic guitar and basses could be delayed a bit as I'd prefer to upgrade our recording equipment (which is still extremely basic) before starting the sampling sessions.
+
+Your suggestions are appreciated, and if you are an user of [Guitarix](https://guitarix.org/), please send comments about your preferred presets, they may be used for the upcoming distorted guitar sound banks.
+
+
 ## 2021.03.04
 
 ![](Images/Bagpipes.jpg)
