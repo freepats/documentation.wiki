@@ -34,7 +34,7 @@ On screen Midi Keyboard using FLTK GUI library and rtmidi MIDI library.
 [Link to FL_MIDIKeyboard source at github](https://github.com/ncassetta/Fl_MIDIKeyboard)
 
 ## FluidSynth - Software synthesizer
-Real-time software synthesizer based on the SoundFont 2 specifications. It does not have a graphical user interface (though there are independend applications that provide one). Several applications utilize it and it has even found its way onto embedded systems and some mobile apps.
+Real-time software synthesizer based on the SoundFont 2 specifications. It does not have a graphical user interface (though there are independend applications that provide one). Several applications utilize it as a library. It has even found its way onto embedded systems and some mobile apps.
 
 [Link to FluidSynth web page](http://www.fluidsynth.org/)
 
