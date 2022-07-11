@@ -21,6 +21,8 @@ Multi-track audio editor and recorder. It can be used to record real instruments
 ## Csound - Sound and music computing system
 Csound has traditionally been used in a non-interactive score driven context, but nowadays it is mostly used in in a real-time context. Csound can run on a host of different platforms including all major operating systems as well as Android and iOS. Csound can also be called through other programming languages such as Python, Lua, C/C++, Java, etc.
 
+[Link to Csound web page](https://csound.com/)
+
 ## DrumGizmo - High quality drum composer
 Multichannel multilayered drum plugin and stand-alone application. It enables you to compose drums in midi and mix them with a multichannel approach. It is comparable to that of mixing a real drumkit that has been recorded with a multimic setup.
 
