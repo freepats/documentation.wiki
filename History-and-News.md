@@ -1,3 +1,18 @@
+## 2022.07.11
+
+Samples under GPL+exception and CC-BY licenses are now deprecated, by users' feedback. Previously, GPL content had to be accompanied by a special exception in order to be accepted into FreePats. The exception avoids the GPL to be transfered to your own compositions, which fixes the main concern, but it continues to be a weird license for sound samples and makes many users unconfortable.
+
+The GPL+exception was first used by FreePats more than 15 years ago, and Creative Commons CC0 didn't exist by then. Most instruments in our archive are already converted to CC0, and the remaining are going to be relicensed (with due permission from all authors) or recorded again. We are recording new electric guitars that will replace our current GPL ones (somewhat slow, but progressing).
+
+CC-BY license is a different case. It's sometimes disliked because its attribution requirement. I personally don't consider that providing credits is a bad thing, quite the opposite, I think it's morally correct to do so. But sometimes it may be inconvenient, depending on how music is distributed. It's currently not clear if CC-BY content will be deleted from our archive or just make CC0 alternatives and continue to include both.
+
+And finally, we have another issue in the works: what we should do with works in the *public domain*? As you may know, Creative Commons CC0 is essentially a public domain dedication, but it also contains a permissive license as fallback for countries where dedicating a work into the public domain is not possible. We think that the fallback is very important. The core of FreePats developers are in one of those european countries where the concept of *public domain* is widely different than the one in USA.
+
+[The GNU project says](https://www.gnu.org/licenses/license-list.en.html): *If you want to release your work to the public domain, we encourage you to use formal tools to do so. We ask people who make small contributions to GNU to sign a disclaimer form; that's one solution. If you're working on a project that doesn't have formal contribution policies like that, CC0 is a good tool that anyone can use. It formally dedicates your work to the public domain, and provides a fallback license for cases where that is not legally possible.*
+
+FreePats doesn't currently have formal contribution policies, and I think that it would be much easier to simply direct authors to CC0 in first place. But sometimes we may not be able to reach all authors, or they may refuse to use CC0... in those cases and to be safe, public domain samples won't be accepted.
+
+
 ## 2021.08.14
 
 ![](Images/EGuitarFSBS.jpg)
