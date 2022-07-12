@@ -66,7 +66,7 @@ Advanced drum machine. It's main goal is to bring professional yet simple and in
 ## libPD
 Pure Data embeddable audio synthesis library.
 
-[Link to library and documentation](http://libpd.cc/about/)
+[Link to library and documentation](https://github.com/libpd/libpd)
 
 ## LMMS
 
@@ -93,6 +93,11 @@ Paul's Extreme Sound Stretch.  Stretches audio files.  FLTK GUI.
 Software for creating and editing a musical instrument based on samples, using the sf2 format. It has been designed to efficiently deal with big sets of instruments involving a large amount of data.
 
 [Link to Polyphone web page](http://www.polyphone-soundfonts.com/)
+
+## Pure Data - or just "Pd"
+Is an open source visual programming language for multimedia. Pure Data is developed by Miller Puckette since 1996 and you can find it on [his official website](http://msp.ucsd.edu/) along with the official documentation and other related resources. This is the official "Pd" or "main distribution" and it is also known as "Pd Vanilla", but there are other forks or "flavours".
+
+[Link to Pure Data web page](https://puredata.info/)
 
 ## SDL Widgets examples
 Various audio programs including BigBand for music composition, SDL Widgets examples to make and edit waveforms and a synthesizer for Android devices.
