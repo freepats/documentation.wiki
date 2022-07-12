@@ -63,7 +63,7 @@ Advanced drum machine. It's main goal is to bring professional yet simple and in
 
 [Link to Hydrogen Wiki](https://github.com/hydrogen-music/hydrogen/wiki)
 
-## libPD
+## libpd
 Pure Data embeddable audio synthesis library.
 
 [Link to library and documentation](https://github.com/libpd/libpd)
