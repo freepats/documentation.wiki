@@ -1,6 +1,6 @@
 ## 2022.07.11
 
-Samples under GPL+exception and CC-BY licenses are now deprecated, by users' feedback. Previously, GPL content had to be accompanied by a special exception in order to be accepted into FreePats. The exception avoids the GPL to be transfered to your own compositions, which fixes the main concern, but it continues to be a weird license for sound samples and makes many users unconfortable.
+Samples under GPL+exception and CC-BY licenses are now deprecated, by users' feedback. Previously, GPL content had to be accompanied by a special exception in order to be accepted into FreePats. The exception avoids the GPL to be transfered to your own compositions, which fixes the main concern, but it continues to be a complex license for sound samples and makes many users uncomfortable.
 
 The GPL+exception was first used by FreePats more than 15 years ago, and Creative Commons CC0 didn't exist by then. Most instruments in our archive are already converted to CC0, and the remaining are going to be relicensed (with due permission from all authors) or recorded again. We are recording new electric guitars that will replace our current GPL ones (somewhat slow, but progressing).
 
