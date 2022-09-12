@@ -1,3 +1,16 @@
+## 2022.09.12
+
+Our new electric guitar sound banks ([clean](https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html) and [distorted](https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html)) are now published. To avoid delaying the release forever, some features were postponed and will be added progressively in future versions:
+
+* More samples.
+* Muted variant.
+* Neck pickups variant.
+* Small version, to be used inside the General MIDI sound bank.
+* Note-off sounds. They can greatly boost the realism.
+
+They are an improvement over the older electric guitar sound banks, and they should continue to improve as new versions are made. We will focus on other instruments for now, but we plan to return to guitars soon.
+
+
 ## 2022.07.11
 
 Samples under GPL+exception and CC-BY licenses are now deprecated, by users' feedback. Previously, GPL content had to be accompanied by a special exception in order to be accepted into FreePats. The exception avoids the GPL to be transfered to your own compositions, which fixes the main concern, but it continues to be a complex license for sound samples and makes many users uncomfortable.
