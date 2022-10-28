@@ -41,7 +41,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 | ------:| -------------------------- | -------------- |
 |     25 | Nylon-String Guitar        | **Done**       |
 |     26 | Steel-String Guitar        | **Done**       |
-|     27 | Jazz Electric Guitar       |                |
+|     27 | Jazz Electric Guitar       | **Done**       |
 |     28 | Clean Electric Guitar      | **Done**       |
 |     29 | Muted Electric Guitar      | **Done**       |
 |     30 | Overdriven Guitar          | In development |
