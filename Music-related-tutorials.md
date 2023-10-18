@@ -3,6 +3,11 @@ Creative Commons licensed music theory PDF.
 
 [Link to ebook](http://tobyrush.com/theorypages/index.html)
 
+## Online Sequencer
+Online music sequencer. Make tunes in your browser and share them with friends!
+
+[Link to platform](https://onlinesequencer.net/)
+
 ## Programming and Using Linux Sound - in depth
 Nice introduction to music software on Linux.
 Has some good coding examples using midi code such as TiMidity++ and other midi libraries.
