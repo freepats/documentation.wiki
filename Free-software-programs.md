@@ -80,6 +80,12 @@ MidiEditor is a free software providing an interface to edit, record, and play M
 
 [Link to program](http://www.midieditor.org/)
 
+## Miditzer
+
+A computer program for PC's that lets you recreate a Wurlitzer Style 216 theatre organ.
+
+[Link to program](https://www.miditzer.org/)
+
 ## MilkyTracker 
 Create and listen to mod and xm files.
 
