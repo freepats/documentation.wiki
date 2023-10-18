@@ -85,6 +85,11 @@ Create and listen to mod and xm files.
 
 [Link to MilkyTracker web page](http://milkytracker.org/)
 
+## MusE Sequencer
+MusE is a full featured MIDI and audio sequencer with recording and editing functionality. Complete with plugin support and automation. 
+
+[Link to program](https://muse-sequencer.github.io/)
+
 ## Mixx
 Integrates the tools DJs need to perform creative live mixes with digital music files.
 
