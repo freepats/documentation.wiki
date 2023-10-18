@@ -74,6 +74,11 @@ This program is a  free cross-platform Digital Audio Workstation. It supports th
 
 [Link to program](https://github.com/LMMS/lmms)
 
+## MidiEditor
+
+MidiEditor is a free software providing an interface to edit, record, and play Midi data.
+[Link to program](http://www.midieditor.org/)
+
 ## MilkyTracker 
 Create and listen to mod and xm files.
 
