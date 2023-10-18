@@ -90,6 +90,11 @@ MusE is a full featured MIDI and audio sequencer with recording and editing func
 
 [Link to program](https://muse-sequencer.github.io/)
 
+##MuseScore
+The world's most popular notation app.
+
+[Link to app](https://musescore.org/en)
+
 ## Mixx
 Integrates the tools DJs need to perform creative live mixes with digital music files.
 
