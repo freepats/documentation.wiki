@@ -28,3 +28,7 @@ Book by [Miller Puckette](https://en.wikipedia.org/wiki/Miller_Puckette), author
 This book provides a practical introduction to Digital Signal Processing.
 
 [Link to book](http://www.analog.com/en/education/education-library/scientist_engineers_guide.html)
+
+## Things & Stuff Wiki Softsynth page
+
+[Link to website](https://wiki.thingsandstuff.org/Softsynths)
