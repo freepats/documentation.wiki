@@ -32,4 +32,4 @@ Musical Artifacts is a web application with the objective of helping musicians f
 This spreadsheet aims to document the sources of sounds used in various video game soundtracks. We only ask that you do not claim this information as your own. This information is freely available for anyone to share and discuss: 
 For crediting, this documentation is managed by the VGM Resources community and the various communities related to it.
 
-[Link to Spreadsheet]https://docs.google.com/spreadsheets/d/1JJBlHHDc65fhZmKUGLrDTLCm6rfUU83-kbuD8Y0zU0o/edit?pli=1#gid=2047725819
+[Link to Spreadsheet](https://docs.google.com/spreadsheets/d/1JJBlHHDc65fhZmKUGLrDTLCm6rfUU83-kbuD8Y0zU0o/edit?pli=1#gid=2047725819)
