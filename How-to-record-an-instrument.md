@@ -8,7 +8,7 @@ You will need different notes of the instrument, from the lowest to the highest 
 
 The correct number of samples will depend on the instrument. If there are too little samples, the synthesizer will have to strech them too much and they will start to sound like if they were slow motion, which is an indication that more samples are needed.
 
-Some instruments will sound good with only 2 samples per octave, but others will require 4 or even all of its individual notes (it may happen when the instrument produce fixed harmonics or frequencies which are not proportional to the base note).
+Some instruments will sound good with only 2 samples per octave, but others will require all of its individual notes (it may happen when the instrument produce fixed harmonics or frequencies which are not proportional to the base note).
 
 ## High quality sound banks
 
