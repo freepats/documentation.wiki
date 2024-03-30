@@ -1,3 +1,10 @@
+## 2024.03.30
+
+![](Images/ButtonAccordionHN.jpg)
+
+We have a new sound bank in our archive from a button accordion. It has been made possible thanks to the work of several people: Jeff Stauffer recorded the instrument in November 2023, and sent the recording to the FreePats project thanks to the intermediation of Piotr Barz. The processing of the samples and creation of the sound bank has been made thanks to the work of [michael02022](https://github.com/michael02022).
+
+
 ## 2022.09.12
 
 Our new electric guitar sound banks ([clean](https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html) and [distorted](https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html)) are now published. To avoid delaying the release forever, some features were postponed and will be added progressively in future versions:
