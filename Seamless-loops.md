@@ -124,5 +124,5 @@ TO DO: Continue writing this article from here.
 
 ### Other problems that may arise
 
-### Note release sounds
+### Release sounds
 
