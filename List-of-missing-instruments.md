@@ -1,6 +1,6 @@
 When an instrument is marked as "In development" in the tables below, it usually means that someone is working on it or that we already got the raw recordings but they are not processed nor uploaded yet.
 
-Creating alternatives for instruments already completed are welcome, but missing instruments are preferred. If you want to start working on a missing instrument please send a message to freepats@zenvoid.org or the [FreePats' mailing list](http://lists.zenvoid.org/listinfo.cgi/freepats-zenvoid.org).
+Creating alternatives for instruments already completed are welcome, but missing instruments are preferred. If you want to start working on a missing instrument please send a message to freepats@zenvoid.org.
 
 ## FreePats General MIDI Sound Set
 
@@ -33,7 +33,7 @@ Creating alternatives for instruments already completed are welcome, but missing
 |     19 | Rock Organ                 | **Done**       |
 |     20 | Church Organ               | **Done**       |
 |     21 | Reed Organ                 |                |
-|     22 | Accordion                  |                |
+|     22 | Accordion                  | **Done**       |
 |     23 | Harmonica                  | In development |
 |     24 | Bandoneon                  |                |
 
