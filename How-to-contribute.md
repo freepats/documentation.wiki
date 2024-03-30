@@ -16,18 +16,12 @@ Please visit this page for more information about sampling: [[How to record an i
 
 You can create a sound bank, either using sound samples recorded by yourself or taking sound samples from an instrument in the FreePats archive that has not been converted to a sound bank format yet.
 
-Please visit this page for more information about sound banks: [[How to create an SFZ sound bank]]
-
 ## Create a small version of a sound bank
 
 A smaller, lower quality version of a sound bank is sometimes useful, when full quality is not required and to use less resources. That's specially important within mobile applications.
 
-If a high quality version of the same sound bank already exists, it should be easier to create a small variation:
-
-* Remove velocity and randomization layers. They add a lot of size, and depending on the intended usage they may not be required.
-* Reduce the number of samples per octave. The correct number of samples per octave to avoid noticeable artifacts will vary depending on the instrument.
-* Sometimes velocity layers may be simulated by creating filtered layers, which take almost no additional space.
+If a high quality version of the same sound bank already exists, it should be easier to create a small variation.
 
 ## Documentation
 
-We are moving the old documentation to this pages, and hopefully expanding it. Please contribute tutorials and examples about installing and using sound banks within free software programs, creating and editing new sound banks, audio processing, synthesizers, technical details about sound bank formats...
+Please contribute tutorials and examples about installing and using sound banks within free software programs, creating and editing new sound banks, audio processing, synthesizers, technical details about sound bank formats...
