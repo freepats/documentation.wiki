@@ -121,6 +121,11 @@ Is an open source visual programming language for multimedia. Pure Data is devel
 
 [Link to Pure Data web page](https://puredata.info/)
 
+## Qtractor
+an Audio/MIDI multi-track sequencer application written in C++ with the [Qt framework](https://qt.io/). Target platform is Linux, where the [Jack Audio Connection Kit](https://jackaudio.org/) (JACK) for audio, and the [Advanced Linux Sound Architecture](https://www.alsa-project.org/) (ALSA) for MIDI, are the main infrastructures to evolve as a fairly-featured Linux desktop audio workstation GUI, specially dedicated to the personal home-studio.
+
+[Link to Qtractor web page](https://qtractor.org/)
+
 ## SDL Widgets examples
 Various audio programs including BigBand for music composition, SDL Widgets examples to make and edit waveforms and a synthesizer for Android devices.
 
