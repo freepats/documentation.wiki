@@ -4,7 +4,7 @@ Here are some updates to keep you informed about FreePats' current activities.
 
 Chickering & Sons Piano Samples.
 
-![](Images/Chickering.jpg)
+![](Images/ChickeringPiano.jpg)
 
 We're working on a set of samples provided by Jeff Stauffer from a Chickering & Sons piano, which is the biggest challenge we've faced to date with its 12 velocity layers, each with 88 notes and note-off sounds.
 
