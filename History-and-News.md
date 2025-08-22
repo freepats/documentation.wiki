@@ -1,9 +1,32 @@
+## 2025.08.22
+
+Here are some updates to keep you informed about FreePats' current activities.
+
+Chickering & Sons Piano Samples.
+
+![](Images/Chickering.jpg)
+
+We're working on a set of samples provided by Jeff Stauffer from a Chickering & Sons piano, which is the biggest challenge we've faced to date with its 12 velocity layers, each with 88 notes and note-off sounds.
+
+Adapting FreePats to Modern Music Production.
+
+Meanwhile, the world of digital music production has evolved astonishingly in recent times, and we've been thinking about how to adapt FreePats to match these new developments. This is a huge challenge that's causing us some headaches.
+
+We're looking into HISE, a tool that could help us build plugins with more user-friendly interfaces trying to get closer to what a professional musician expects today. But that's only one part of the equation.
+
+A major leap has recently occurred with generative AI, spectral modeling synthesis and other algorithms that allow for amazing things. It's now possible to record violinists playing their violin, simply by having them perform pieces of music or improvisations, without the need to record the samples separately, without having to cut and classify the samples into layers and dynamics, and without processing everything into a sound bank. Software can learn how the instruments sounds directly from live performances. If we then pass a MIDI sequence to the trained model, it can render the MIDI sequence into a more authentic and natural violin audio track than we could ever achieve with samples. All of this with a tiny fraction of time and effort.
+
+These new technologies aren't popular with everyone; there are conflicting opinions among our collaborators. But the truth is, this is already being used in the professional field, and we can't ignore it or we'll be left disconnected from the world.
+
+So, how can we update FreePats to be considered a viable alternative in the current professional sound production environment? Are there any tools in the world of free software that are being updated to match modern developments and that we can use as a base?
+
+We don't have answers to these questions yet, we're still trying to figure it out.
+
 ## 2024.03.30
 
 ![](Images/ButtonAccordionHN.jpg)
 
 We have a [new sound bank in our archive](https://freepats.zenvoid.org/Organ/accordion.html#ButtonAccordionHN) from a button accordion. It has been made possible thanks to the work of several people: Jeff Stauffer recorded the instrument in November 2023, and sent the recording to the FreePats project thanks to the intermediation of Piotr Barz. The processing of the samples and creation of the sound bank has been made thanks to the work of [michael02022](https://github.com/michael02022).
-
 
 ## 2022.09.12
 
@@ -16,7 +39,6 @@ Our new electric guitar sound banks ([clean](https://freepats.zenvoid.org/Electr
 * Note-off sounds. They can greatly boost the realism.
 
 They are an improvement over the older electric guitar sound banks, and they should continue to improve as new versions are made. We will focus on other instruments for now, but we plan to return to guitars soon.
-
 
 ## 2022.07.11
 
@@ -32,7 +54,6 @@ And finally, we have another issue in the works, about works in the *public doma
 
 FreePats doesn't currently have formal contribution policies, and I think that it would be much easier to simply direct authors to CC0 in first place. But sometimes we may not be able to reach all authors, or they may refuse to use CC0... in those cases and to be safe, public domain samples won't be accepted.
 
-
 ## 2021.08.14
 
 ![](Images/EGuitarFSBS.jpg)
@@ -42,7 +63,6 @@ I'd like to announce that an effort to improve the entire guitar section of Free
 Acoustic guitar and basses could be delayed a bit as I'd prefer to upgrade our recording equipment (which is still extremely basic) before starting the sampling sessions.
 
 Your suggestions are appreciated, and if you are an user of [Guitarix](https://guitarix.org/), please send comments about your preferred presets, they may be used for the upcoming distorted guitar sound banks.
-
 
 ## 2021.03.04
 
