@@ -8,6 +8,11 @@ Convert ABC notation (which can be created in any text editor) to midi and back 
 
 [Link to abcmidi web page](http://abc.sourceforge.net/abcMIDI/)
 
+## All of the Music
+An application to generate by brute force all mathematically possible melodies and write them to MIDI files. The application accepts various parameters (e.g., pitch, rhythm, length) to mathematically exhaust all melodies that have ever been — and are mathematically possible. MIDI files were written to disk were copyrighted to Creative Commons Zero (CC0) to leave many (or perhaps all) melodies open for other songwriters to use without fear of being sued.
+
+[Link to All the Music LLC](https://allthemusic.info/)
+
 ## Ardour
 This program records, edits, mixes and masters audio and MIDI projects.
 
