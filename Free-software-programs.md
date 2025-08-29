@@ -43,6 +43,11 @@ Real-time software synthesizer based on the SoundFont 2 specifications. It does 
 
 [Link to FluidSynth web page](http://www.fluidsynth.org/)
 
+## FreePats - Sound Library
+FreePats is a project for the creation of a free and open collection of digital instruments for music production. Sound banks are made by recording individual notes of an instrument, with different dynamics and articulations. Those recordings are the basic pieces of a sound bank, usually called samples of an instrument.
+
+[Link to FreePats web page](https://freepats.zenvoid.org/)
+
 ## gramofile
 Records/plays audio and has audio filtering to remove noise.
 
