@@ -8,6 +8,11 @@ Online music sequencer. Make tunes in your browser and share them with friends!
 
 [Link to platform](https://onlinesequencer.net/)
 
+## Pico-8
+Pico-8 has a high quality SFX and Music editor built in, as well as a large library of games and demos.
+
+[Link to platform](https://www.lexaloffle.com/)
+
 ## Programming and Using Linux Sound - in depth
 Nice introduction to music software on Linux.
 Has some good coding examples using midi code such as TiMidity++ and other midi libraries.
