@@ -151,6 +151,11 @@ Software for editing, managing and playing musical instruments for MIDI music co
 
 [Link to Swami web page](http://www.swamiproject.org/)
 
+## TIC-80
+TIC-80 is a FREE and OPEN SOURCE fantasy computer for making, playing and sharing tiny games. Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Can run from browser.
+
+[Link to web page](https://tic80.com/) [Link to github](https://github.com/nesbox/TIC-80/wiki)
+
 ## TiMidity++
 Midi player. Can convert midi to wave files. Can play midi files over network. 
 Play midi files in archives. Can use GUS patches and soundfonts for voice data. Can play mod files and extract midi from mod files. Can display sound spectrogram. Can run as a service.
