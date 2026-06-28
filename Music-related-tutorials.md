@@ -8,6 +8,11 @@ Online music sequencer. Make tunes in your browser and share them with friends!
 
 [Link to platform](https://onlinesequencer.net/)
 
+## DefleMask
+DefleMask is a cross-platform and multi system chiptune music tracker. The first of its kind in history. Also the first tracker with multiplayer and cross-platform collaboration. It has many built in tutorials and demos.
+
+[Link to software](https://www.deflemask.com/)
+
 ## Pico-8
 Pico-8 has a high quality SFX and Music editor built in, as well as a large library of games and demos.
 
