@@ -53,6 +53,9 @@ FreePats is a project for the creation of a free and open collection of digital 
 
 [Link to FreePats web page](https://freepats.zenvoid.org/)
 
+## Furnace - chiptune music tracker
+Supports nearly every old-school 8-bit/16-bit system out there, has a realtime sound engine. It is also DefleMask-compatible.
+
 ## gramofile
 Records/plays audio and has audio filtering to remove noise.
 
