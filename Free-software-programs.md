@@ -151,6 +151,12 @@ Swiss army knife of sound processing programs.  Audio conversion utilities.
 
 [Link to sox web page](http://sox.sourceforge.net/)
 
+## Schism Tracker
+
+Schism Tracker is a free and open-source reimplementation of [Impulse Tracker](https://github.com/schismtracker/schismtracker/wiki/Impulse-Tracker), a program used to create high quality music without the requirements of specialized, expensive equipment, and with a unique "finger feel" that is difficult to replicate in part. The player is based on a highly modified version of the [ModPlug](https://openmpt.org/legacy_software) engine, with a number of bugfixes and changes to [improve IT playback](https://github.com/schismtracker/schismtracker/wiki/Player-abuse-tests).
+
+[Link to Schism Tracker web page](https://schismtracker.org/)
+
 ## Swami - SoundFont editor
 Software for editing, managing and playing musical instruments for MIDI music composition. The editor is currently focused on the sf2 format. Uses FluidSynth as its playing engine.
 
